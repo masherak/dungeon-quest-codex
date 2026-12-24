@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="DUNGEONQUESTCODEX_TOGGLE" header="DUNGEONQUESTCODEX" category="ADDONS">
+		DungeonQuestCodex_Toggle()
+	</Binding>
+</Bindings>

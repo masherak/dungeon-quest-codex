@@ -1,0 +1,214 @@
+17|Magenta Cap Clusters jsou fialové houby. Rostou v chodbách vykopávek před portálem i uvnitř instance; na 12 klobouků potřebuješ několik trsů.
+2202=17
+704|Carved Stone Urns stojí v chodbách vykopávek před portálem. Do dungeonu vůbec nemusíš.
+709|Tablet of Ryun'eh je v Ancient Chest v chodbách vykopávek před portálem.
+721|Hammertoe Grez stojí v chodbách vykopávek před portálem.
+722|Magregan Deepshadow je elitní trpaslík Dark Iron, který chodí v chodbách před portálem. Vezmi mu amulet a vrať se, Hammertoe Grez je kousek odtud.
+1139|Tablet of Will leží uvnitř instance, vedle bosse Galgann Firehammer.
+1360|Krom Stoutarm's Chest stojí v North Common Hall, v chodbách před portálem.
+2342|Garrett Family Chest stojí v South Common Hall, v chodbách před portálem.
+1956|Obsidian Sentinel je kamenný obr, který hlídá zadní vchod do Uldamanu. Během boje se rozpadá na střepy; zdroj energie padá z něj.
+2198|Shattered Necklace padá náhodně z trpaslíků a troggů na vykopávkách, v chodbách i uvnitř. Použitím začni quest a odnes ho do Ironforge, čeká tam Talvash del Kissel.
+2283|Shattered Necklace padá náhodně z trpaslíků a troggů na vykopávkách, v chodbách před portálem i uvnitř.
+2200|Remains of a Paladin leží uvnitř instance. Prohledáním těla quest pokračuje.
+2284|Remains of a Paladin leží uvnitř instance. Prohledej tělo a najdi deník.
+2201|Rubín: v Shadowforge Cache ve vykopávkách Dark Iron na západní straně instance; když ji otevřeš, vyskočí na tebe záloha. Safír: padá z troggího náčelníka jménem Grimlok. Topaz: v nápadné urně poblíž Lost Dwarves. Až budeš mít všechny tři, použij Phial of Scrying.
+2339|Rubín: v Shadowforge Cache ve vykopávkách Dark Iron na západní straně instance; když ji otevřeš, vyskočí na tebe záloha. Safír: padá z troggího náčelníka jménem Grimlok. Topaz: v nápadné urně poblíž Lost Dwarves. Zdroj energie padá z posledního bosse, kterým je Archaedas.
+2204|Zdroj energie padá z posledního bosse, kterým je Archaedas.
+2398|Baelog a jeho dva společníci stojí v postranní místnosti uvnitř instance. K Alianci jsou přátelští; promluv s ním.
+2240|Z truhly, u které stojí Baelog, vezmi Gni'kiv Medallion a z bosse Revelosh Shaft of Tsol. Spoj je do Staff of Prehistoria a hůl použij na model v Map Chamber: otevřou se dveře k bossce Ironaya. Zabij ji a vejdi do komnaty za ní.
+2278|Až bude Archaedas mrtvý, vejdi do místnosti za ním. S NPC stone watcher projdi celé vyprávění a pak použij Discs of Norgannon.
+2418|Oba druhy power stones padají z trpaslíků Shadowforge na vykopávkách, v chodbách před portálem i uvnitř.
+2768|Sergeant Bly je jeden z vězňů na vrcholu pyramidy. Klece otevři pomocí Executioner's Key, který padá z nepřítele Sandfury Executioner, přežij boj na schodech a pak s Blyem dole promluv: obrátí se proti tobě a prut padne z něj.
+2770|Udeř do gongu u nádrže palicí Mallet of Zul'Farrak a vyvoláš bosse Gahz'rilla. Palice se vyrábí v Hinterlands: Sacred Mallet má Qiaga the Keeper u Altar of Zul, vezmi mu ji a použij ji na oltáři na vrcholu Jintha'Alor.
+2846|Tiara padá z bossky Hydromancer Velratha. Stojí u nádrže, kde se vyvolává Gahz'rilla.
+2865|Scarabové se rojí v jedné části města a nejsou elitní. Jakmile je najdeš, máš pět celých krunýřů rychle.
+2936|Tablet of Theka stojí v místnosti bosse Theka the Martyr. Stačí si ji přečíst.
+2991|Nekrum Gutchewer se do boje přidá na konci eventu na schodech pyramidy, spolu s ním přijde Shadowpriest Sezz'ziz.
+3042|Lahvičky můžou padnout z kteréhokoli trolla ve městě. 20 kusů zabere většinu celého průchodu, takže prohledej každé tělo.
+3527|První deska padá z bosse Theka the Martyr, druhá z bossky Hydromancer Velratha u nádrže.
+96770|Witch Doctor Zum'rah čeká v části města se hřbitovem. Během boje s ním lezou z hrobů zombie.
+96775=96770
+80411|Projdi portálem bez skupiny. Talisman je zamčený ve Spellbound War Chest. K otevření potřebuješ Hollow Emblem ze Sandfury Cache a dvě Vile Concoctions z Clay Vessels, všechno je schované v chatrčích u pyramidy.
+7028|Theradric Crystal Carvings padají z většiny nepřátel v Maraudonu, v jeskyních před portály i uvnitř.
+7029|Lahvičku naplň v jezírku s oranžovým krystalem, které je těsně před oranžovým portálem. Uvnitř oranžového křídla použij plnou lahvičku na Vylestem Vines; z každé vyleze Noxxious Scion. Zabij jich osm.
+7041=7029
+7044|Celebrian Rod padá z bosse Noxxion na oranžové straně, Celebrian Diamond z bosse Lord Vyletongue na fialové. Pak poraz bosse Celebras the Cursed tam, kde se obě strany setkávají, a promluv s jeho vykoupenou podobou.
+7046|Zůstaň během rituálu u NPC Celebras the Redeemed a dělej, co říká. Na konci dostaneš Scepter of Celebras, který otevírá portál do vnitřní části Maraudonu.
+7064|Princess Theradras je poslední bosska, na dně vnitřní části.
+7065=7064
+7066|Až Princess Theradras zemře, objeví se vedle ní Zaetar's Spirit a quest nabídne. Semínko odnes do Moonglade, čeká tam Keeper Remulos.
+7067|Nejdřív u vchodu do Maraudonu zabij nepřítele Nameless Prophet a získej Amulet of Spirits; když ho máš na sobě, vidíš duchy pěti Khanů. Jsou po celém Maraudonu, někteří v jeskyních před portály a poslední uvnitř. Jejich drahokamy spoj do Amulet of Union.
+7068|Shadowshard Fragments padají z nepřátel Shadowshard rumbler a smasher ve fialových krystalových jeskyních před fialovým portálem. Do instance nemusíš.
+7070=7068
+93404|Earth Song Splash je malý gejzír na hladině jezírka, ve kterém plave Rotgrip, pod bosskou Princess Theradras. Hledej ve východní části jezírka, pod kamenným mostem. Až se vrátíš do Woodwyrd, použij vodu na hořícího treanta vedle zadavatele questu, ne na něj samotného.
+1445|Fetishes of Hakkar padají z trollů Atal'ai ve vnějších chodbách před portálem i uvnitř.
+1475|Atal'ai Tablets jsou malé kamenné desky na zemi. Některé jsou ve vnějších chodbách před portálem, víc jich je uvnitř instance.
+1446|Jammal'an the Prophet stojí za bariérou. Zmizí, když zabiješ šest trollích minibossů na balkonech horního kruhu.
+3446|Altar of Hakkar stojí v nejnižší místnosti, uprostřed kruhu hadích soch.
+3447|Šest hadích soch kolem oltáře aktivuj v tomhle pořadí: jih, sever, jihozápad, jihovýchod, severozápad, severovýchod. Objeví se Atal'alarion; po jeho smrti je odměna v modle uprostřed.
+3528|V Sanctum of the Fallen God použij Egg of Hakkar a spustíš event. Zabíjej Hakkari Bloodkeepers, ber jim Hakkari Blood a uhas jí čtyři věčné plameny. Pak se objeví Avatar of Hakkar: zabij ho, vezmi Essence of Hakkar a naplň jí vejce.
+3373|Esence padá z bosse Shade of Eranikus. Použitím začni quest a vlož ji do Essence Font ve stejné místnosti.
+4143|Atal'ai Haze padá ze slizů, červů a Deep Lurkers v nejnižší části chrámu.
+4146=4143
+8232|Morphaz stojí společně s bossem Hazzas v sále na vzdáleném konci chrámu, těsně před místem, kde je Shade of Eranikus.
+8236=8232
+8253=8232
+8257=8232
+8413|Z každého ze šesti trollích minibossů na balkonech horního kruhu padá jedno voodoo pero. Zabij všechny: Gasher, Zul'Lor, Hukku, Zolo, Mijan a Loro.
+8418=8413
+8422=8413
+8425=8413
+9053|Atal'alarion je strážce, kterého vyvolá hádanka se sochami v nejnižší místnosti. Sochy aktivuj v tomhle pořadí: jih, sever, jihozápad, jihovýchod, severozápad, severovýchod.
+96088|Tři bossové ve třech dungeonech: Shade of Eranikus v Sunken Temple, Varrox Bleakhoof v Blackmaw Hold a Nanaya v The Shaper's Terrace. Quest se vrací každý týden.
+3801|Franclorn Forgewright mluví jen s mrtvými. Zemři uvnitř Blackrock Mountain a promluv s jeho duchem u hrobky na plošině nad lávou, poblíž vchodu do dungeonu.
+3802|Fineous Darkvire obchází Hall of Crafting, kousek od místa, kde je Lord Incendius. Ironfel odnes do Shrine of Thaurissan a vlož ho na sochu (Franclorn Forgewright); dostaneš Shadowforge Key.
+3907|Lord Incendius stojí u Black Anvil.
+4263=3907
+3981|Commander Gor'shak sedí v cele v Detention Block. Prison Cell Key padá z bossky High Interrogator Gerstahn.
+3982|Promluv s Gor'shakem v jeho cele a braň ho před trpaslíky, kteří vtrhnou dovnitř.
+4001|Kharan Mighthammer je zavřený v jiné cele v Detention Block. Vyslechni celý jeho příběh a pak jdi za Thrallem.
+4003|Emperor Dagran Thaurissan je poslední boss. Princess Moira Bronzebeard ho během boje léčí: nezabíjej ji. Promluv s ní, až bude císař mrtvý.
+4362=4003
+4004|Nabídne ho Princess Moira v trůnním sále hned po smrti císaře, pokud boj přežila.
+4363=4004
+4024|Až bude Bael'Gar mrtvý, použij na jeho ostatky Altered Black Dragonflight Molt a zachyť ohnivou esenci.
+4063|Golem Lord Argelmach stojí v Manufactory. Intact Elemental Cores padají z golemů a konstruktů kolem něj.
+4081|Guardsmen, Wardens a Footmen jsou trpaslíci z první části: Detention Block a chodby kolem Ring of Law.
+4082|Medics, Soldiers a Officers jsou ve West Garrison, cestou k bossovi General Angerforge.
+4083|Pro postavy s profesí Mining. Gloom'rel je jeden ze sedmi trpasličích duchů v Summoners' Tomb. Promluv s ním dřív, než začne boj, a pak vlož do Spectral Chalice 2 Star Rubies, 20 Gold Bars a 10 Truesilver Bars. Naučíš se tavit dark iron.
+4123|Heart of the Mountain je v Black Vault. Otevři všech dvanáct schránek pomocí Relic Coffer Keys, které padají z trpaslíků po celém dungeonu. Probudí se Watchman Doomgrip a jeho golemové; až budou mrtví, otevře se tajný sejf.
+4126|V hospodě Grim Guzzler rozbij tři Thunderbrew Lager Kegs. Vtrhne tam Hurley Blackbreath se svou partou a recept padá z něj.
+4134=4126
+4132|General Angerforge velí West Garrison. Když má málo zdraví, volá posily.
+4136|Ribbly Screwspigot sedí v hospodě Grim Guzzler. Promluv s ním a zaútočí i se svými kumpány.
+4201|Mistress Nagmara stojí v hospodě Grim Guzzler. Gromsblood je bylina, Giant Silver Veins padají z obrů v Azshaře a lahvička se plní v Golakka Hot Springs v Un'Goro Crater. Když quest odevzdáš, otevře ti zadní dveře hospody.
+4241|Marshal Windsor je v cele v Detention Block. Prison Cell Key padá z bossky High Interrogator Gerstahn.
+4264|Vzkaz padá náhodně z trpaslíků v Blackrock Depths, až dokončíš Abandoned Hope. Použij ho a ukaž ho Marshalu Windsorovi v jeho cele.
+4282|Ztracené informace mají dvě části: jedna padá z bosse Golem Lord Argelmach, druhá z bosse General Angerforge.
+4322|Doprovod přes Detention Block: Windsor si jde pro výstroj a osvobodí přátele z cel. Nejdřív blok vyčisti a pak ho udrž naživu.
+4286|Dark Iron Fanny Packs padají z trpaslíků Anvilrage po celém dungeonu.
+4295|Private Rocknot sedí v hospodě Grim Guzzler. U barmana (Plugger Spazzring) kup Dark Iron Ale Mugs a dávej je Rocknotovi po jednom. Po pár korbelech vstane a prorazí zadní dveře hospody.
+4341|Kharan Mighthammer je zavřený v cele v Detention Block. Prison Cell Key padá z bossky High Interrogator Gerstahn.
+7201|Essence of the Elements padá z golemů a elementálů, třeba kolem bosse Golem Lord Argelmach a u Black Anvil.
+8961|Incendicite padá z bosse Lord Incendius u Black Anvil v Blackrock Depths a Ember z bosse Pyroguard Emberseer v Upper Blackrock Spire. Ve Foreveru je třetí částí Ash of Asharell: u Forgotten Brazier v Burning Steppes (72.6, 68.8) vyvolej nepřítele Executor Asharell a vezmi na něj celou skupinu. Hallowed Brazier prodávají quartermasteři Argent Dawn při reputaci Honored.
+9015|Spusť event v Ring of Law, a zatímco High Justice Grimstone čte rozsudek, zapíchni Banner of Provocation doprostřed arény. Místo obvyklých bestií vyjde Theldren se svými gladiátory.
+97197|Úlomek padá z bosse Magmus. Hlídá Iron Hall před trůnním sálem císaře.
+96075|Tři bossové: General Drakkisath v Upper Blackrock Spire, Overlord Wyrmthalak v Lower Blackrock Spire a Emperor Thaurissan v Blackrock Depths. Quest se vrací každý týden.
+4771|Dawn's Gambit polož do Viewing Room, učebny, kde učí Vectus a Marduk Blackpool. Studenti se změní v kostlivce a Vectus začne útočit.
+5341|Čtyři listiny leží na stolech. Southshore: v levém rohu prvního velkého sálu. Tarren Mill: vedle schodů, které vedou dolů k bossce Jandice Barov. Brill: na pravé straně laboratoře, kde je Ras Frostwhisper. Caer Darrow: v místnosti, kde je Lord Alexei Barov, jedné ze šesti kolem Headmaster's Study.
+5343=5341
+5382|Doctor Theolen Krastinov je jeden ze šesti minibossů v místnostech kolem Headmaster's Study. Ostatky Evy a Luciena jsou hromady masa po stranách jeho místnosti; spal obě.
+5384|Najdi terasu, na kterou vedou postranní dveře kousek za začátkem školy, a do ohniště na ní vlož Blood of Innocents. Přiletí Kirtonos the Herald.
+5466|Ras Frostwhisper stojí v laboratoři. Soulbound Keepsake ho změní ve smrtelníka; sesílá se dlouho, takže ho skupina musí zaměstnat. Pak ho zabij a vezmi jeho hlavu.
+5515|Jandice Barov čeká v kryptě ve sklepě; schody dolů jsou v sále těsně před místností s dráčaty. Rozdělí se na iluze a zranit jde jen ta pravá, tak si ji označ.
+5529|Plagued Hatchlings jsou dráčata, která zaplňují jeden velký sál uprostřed školy, nad místností bosse Rattlegore. Tahej je po malých skupinkách.
+5582|Šupina padá náhodně z Plagued Hatchlings. Použitím začni quest.
+7629|Alchymistická laboratoř stojí v místnosti bosse Ras Frostwhisper. Vedle ní použij Imp in a Jar a počkej, až imp pergamen dopíše.
+7647|Divination Scryer použij ve sklepě Great Ossuary, v místnosti bosse Rattlegore. Zaútočí několik vln duchů po sobě a pak se objeví Death Knight Darkreaver.
+97185=7647
+97169=7647
+8969|V laboratoři, kde je Ras Frostwhisper, použij Brazier of Beckoning a vyvoláš bosse Kormok. Místnost nejdřív vyčisti.
+8992=8969
+6502|General Drakkisath je poslední boss Upper Blackrock Spire. Je to poslední krok dlouhé série Aliance, která začíná u Marshala Windsora v Blackrock Depths.
+6602|General Drakkisath je poslední boss Upper Blackrock Spire. Je to poslední krok dlouhé série Hordy, která začíná questem Warlord's Command.
+7490|Hlava Onyxie padá při každém zabití jen pro jednoho hráče. Použitím začni quest.
+7495=7490
+7509|Během boje polož Unfired Ancient Blade na zem před Onyxii, aby na čepel dýchla oheň. Seber Heated Ancient Blade a použij ji na její tělo, než vychladne.
+7441|Pusillin je imp u vchodu do východního křídla. Promluv s ním a honi ho celým křídlem; na poslední zastávce bojuje a padne z něj kniha i Crescent Key.
+7488|Lethtendris stojí na vyvýšené plošině v první části východního křídla se svým impem jménem Pimgib.
+7489=7488
+5526|Až bude Alzzin the Wildshaper mrtvý, objeví se u paty liány v jeho místnosti Felvine Shard. Vezmi ho a zapečeť do Reliquary of Purity.
+7463|Hydrospawn je vodní elementál v místnosti s bazénem ve východním křídle.
+7581|Satyr Blood padá ze satyrů Wildspawn ve východním křídle.
+8967|V místnosti bosse Alzzin the Wildshaper na konci východního křídla použij Brazier of Beckoning a vyvoláš bossku Isalien. Místnost nejdřív vyčisti.
+8990=8967
+7461|Zabij strážce u pěti pylonů po západním křídle a shoď tím silové pole, pak zabij bosse Immol'thar v jeho vězení. Potom vyjdi do Athenaeum a poraz bosse Prince Tortheldrin.
+7877|Po The Madness Within se ti otevře truhla s pokladem u paty schodů v Athenaeum.
+7631|Rituál se dělá ve vězení, kde byl Immol'thar, až bude mrtvý. Udržuj bell, wheel a candle v chodu, zatímco útočí démoni, pak poraz nepřítele Xorothian Dreadsteed a spoutej jeho ducha.
+7643|V západním křídle zabij bosse Tendris Warpwood. Vedle něj se objeví Ancient Equine Spirit; nakrm ho Manna-Enriched Horse Feed.
+7644|Nabídne ho Ancient Equine Spirit hned po nakrmení.
+1193|Rozbitá past leží na zemi v severním křídle. Oprav ji pomocí Thorium Widget a Frost Oil: zmrazí nepřítele Guard Slip'kik, což pomůže při tribute runu.
+5518|Knot Thimblejack je připoutaný v severním křídle. Ogre Tannin je v košíku v horním patře křídla; když ho vezmeš, přijde ogr. V hotovém obleku projdeš kolem bosse Captain Kromcrush.
+5519|Opakovatelná verze: přines NPC Knot Thimblejack stejné suroviny na další Gordok Ogre Suit.
+5525|Gordok Shackle Keys padají z ogrů v severním křídle. Jeden potřebuje Knot Thimblejack.
+7429=5525
+5528|Promluv s NPC Stomper Kreeg, až budeš vládnout Gordokům: King Gordok musí zemřít, dokud jsou jeho stráže naživu.
+7703|Captain Kromcrush ho nabídne, až budeš vládnout Gordokům. Rukavice je v The Prince's Chest, která stojí v Athenaeum za bossem Prince Tortheldrin a jde otevřít po jeho smrti.
+7481|Skeletal Remains of Telmius Dreamseeker leží v Athenaeum, knihovně Dire Maul. Dostaneš se do ní ze severního i ze západního křídla.
+7482=7481
+7483|Lorekeeper Lydros stojí v Athenaeum. Přines libram i všechny uvedené suroviny najednou.
+7484=7483
+7485=7483
+98685|Lorekeeper Lydros stojí v Athenaeum. Libram of Binding padá v západním křídle z arkánních stvoření a z bosse Immol'thar.
+7507|Kniha padá v Dire Maul vzácně. Vrať ji v Athenaeum, čeká tam Lorekeeper Lydros, a začne série o Quel'Serrar.
+8948|Falrin Treeshaper stojí v Athenaeum, knihovně Dire Maul.
+8949|Ogre Warbeads padají z ogrů v severním křídle Dire Maul a z ogrů v Lower Blackrock Spire.
+8950|Jeering Spectre's Essence padá z duchů v západním křídle. Dark Runes jsou ze Scholomance.
+96076|Tři bossové ve třech křídlech: Alzzin the Wildshaper na východě, Prince Tortheldrin na západě a King Gordok na severu. Quest se vrací každý týden.
+4701|Halycon je worgí matka v doupěti ve spodní části Spire. Po její smrti přiběhne její druh Gizrul the Slavener.
+4724=4701
+4729|Klec použij na Bloodaxe Worg Pup v doupěti worgů, kde je Halycon.
+4862|Spire Spider Eggs leží v pavoučích chodbách, kde je Mother Smolderweb. Otevřené vejce může vypustit pavoučky.
+4866|Nech se od bossky Mother Smolderweb otrávit jedem Mother's Milk a jdi rovnou ven, čeká tam Ragged John. Musíš to stihnout, než otrava vyprší, a nesmíš ji vyléčit.
+4867|Potřebuješ Omokk's Head z bosse Highlord Omokk a Roughshod Pike, která se opírá o zeď u dřevěných mostů kousek za začátkem. Za pavouky narazíš znovu na ogry a na hromadu lebek: tam píku zapíchni, použij hlavu a přežij vlny ogrů, dokud nepřijde Urok Doomhowl.
+4981|Těsně před tunelem k bossovi Highlord Omokk je propadlá podlaha. Bijou stojí o patro níž, seskoč k ní.
+4982|Bijou's Belongings je malá krabička, která může stát na několika místech hlouběji ve Spire, třeba v místnosti bosse War Master Voone nebo u rampy dolů k pavoukům. Cestou se rozhlížej a přines ji zpátky.
+5001=4982
+5081|Tři bossové spodní části Spire: Highlord Omokk nahoře v ogří části, War Master Voone v trollí části a Overlord Wyrmthalak úplně na konci.
+4903|Tři bossové spodní části Spire: Highlord Omokk nahoře v ogří části, War Master Voone v trollí části a Overlord Wyrmthalak úplně na konci. Important Blackrock Documents leží na zemi vedle jednoho z nich.
+4742|Zadavatel questu vypadá jako Scarshield Infiltrator, který stojí sám v malé místnosti ve spodní části Spire; že je to Vaelan, prozradí, až za ním přijdeš s Unadorned Seal of Ascension, která vzácně padá z orků. Drahokamy padají z bossů Highlord Omokk (Spirestone), War Master Voone (Smolderthorn) a Overlord Wyrmthalak (Bloodaxe).
+4743|Tenhle krok je mimo dungeon: ve Wyrmbog v Dustwallow Marsh oslab draka jménem Emberstrife, polož před něj pečeť a nech ji vykovat v jeho plamenech. Hotová pečeť otevírá Upper Blackrock Spire.
+4788|Pátá deska stojí v místnosti bossky Shadow Hunter Vosh'gajin, šestá v místnosti bosse War Master Voone.
+5089|Dopis padá z bosse Overlord Wyrmthalak. Použitím začni quest, dopis si pak bere Marshal Maxwell.
+5103|Poblíž orčích vyvolávačů vede za bednami chodba dolů k lávovému proudu. Leží tam lidské ostatky a rukavice jsou v lávě před nimi.
+8966|V místnosti bosse War Master Voone ve spodní části Spire použij Brazier of Beckoning a vyvoláš bosse Mor Grayhoof.
+8989=8966
+4734|Eggscilloscope Prototype použij na vejce v Rookery, líhni za bossem Pyroguard Emberseer. Nechoď k vejcím moc blízko, jinak se vylíhnou.
+4735|V Rookery zmraz vejce pomocí Eggscilloscope a pak na něj použij Collectronic Module; potřebuješ jich osm. Po bossovi General Drakkisath můžeš do Rookery taky seskočit a dodělat to tam.
+4764|Doomrigger's Coffer stojí v Rookery, v místnosti, kde je Father Flame. Na konci průchodu tam můžeš taky seskočit.
+4768|Deska je v Rookery: jdi nahoru a vlevo. Vypadá jako šedý kamenný čtverec.
+5102|General Drakkisath je poslední boss, ve svém trůnním sále.
+4974|Warchief Rend Blackhand přiletí do Blackrock Stadium na drakovi jménem Gyth po vlnách orků a draků.
+6569|Black Dragonspawn Eyes padají z dragonspawnů v Blackrock Spire.
+5160|Awbee je modré dráče přikované v horní části Spire. Promluv s ním a šupinu odnes do Winterspringu, čeká tam Haleh: dostaneš se k ní jeskyní Mazthoril, když stoupneš na runu v zadní místnosti.
+5127|Goraluk Anvilcrack pracuje u výhně v horní části Spire. Zabij ho a na jeho tělo použij Blood Stained Pike. Nedokovaný breastplate leží vedle jeho výhně.
+5047|Zadavatel questu je schovaný uvnitř bosse The Beast v horní části Spire. Objeví se, až bude boss mrtvý a jeho tělo stažené z kůže, na což je potřeba velmi vysoký Skinning.
+8995|V místnosti bosse The Beast použij Brazier of Beckoning a vyvoláš bosse Lord Valthalak. Po jeho smrti použij na tělo amulet a promluv s jeho duchem.
+8996|Nabídne ho Spirit of Lord Valthalak hned po boji.
+5122|Malor's Strongbox stojí ve Scarlet Bastion, vedle bosse Malor the Zealous. Medailon přines zpátky do kaple na straně hlavní brány, čeká tam Aurius.
+5125|Až bude mít Aurius medailon, přidá se k tobě v boji proti bossovi Baron Rivendare. Promluv s ním, až bude baron mrtvý.
+5212|Vzorky můžou padnout z kteréhokoli nemrtvého ve Stratholme.
+5213|Scourge Data je malá krabička, která se objeví v jednom ze tří zikkuratů na straně service gate. Zkontroluj všechny; vzít si ji může celá skupina.
+5214|Krám s tabákem, který měl Ezra Grimm, je na straně hlavní brány: od vchodu se drž vlevo až do slepé uličky. Když krabičku otevřeš, vyjde Fras Siabi a zaútočí.
+5243|Svěcená voda je v bednách se zásobami po celém městě. Z některých beden místo ní vyletí hmyz.
+5251|Archivist Galford stojí ve Scarlet Bastion na konci strany hlavní brány. Po jeho smrti spal Scarlet Archive za ním. Pokud máš i Of Love and Family, vezmi nejdřív obraz: shoří spolu s archivem.
+5262|Hlava padá z bosse Balnazzar, který se v poslední místnosti Scarlet Bastion skrývá jako Grand Crusader Dathrohan.
+5263|Baron Rivendare je poslední boss na straně service gate.
+5282|Egan's Blaster použij na duchy měšťanů v ulicích. Z každého vyjde Restless Soul; použij blaster i na ni.
+5463|Menethil's Gift je symbol na podlaze místnosti bosse Baron Rivendare. Po jeho smrti na něj polož Keepsake of Remembrance.
+5464|Klikni znovu na symbol v místnosti bosse Baron Rivendare, quest přijmi a Soulbound Keepsake odnes ven, čeká tam Leonid Barthalomew.
+5848|Obraz visí na pravé stěně místnosti bosse Archivist Galford ve Scarlet Bastion a jsou na něm dva měsíce. Kliknutím vezmi obraz schovaný za ním. Udělej to dřív, než někdo spálí Scarlet Archive, protože obraz shoří s ním.
+6163|Ramstein the Gorger vyjde z jatek, až budou abominace na náměstí mrtvé.
+8945|Průchod na čas na straně service gate: na bosse Baron Rivendare máš 45 minut a čas běží od otevření první brány. Cestou zabij bosse ve třech zikkuratech. V jeho místnosti pak osvobodíš zajatce jménem Ysida Harmon.
+8946|Nabídne ho Ysida Harmon v místnosti bosse Baron Rivendare po záchraně na čas.
+8968|V poslední místnosti Scarlet Bastion, na straně hlavní brány, použij Brazier of Beckoning a vyvoláš bosse Jarien a Sothos.
+8991=8968
+7642|Z dungeonu pochází jen pět lahviček Stratholme Holy Water: jsou v bednách se zásobami po celém městě.
+97179=7642
+84330|Maleki the Pallid je boss v jednom ze tří zikkuratů na straně service gate. Rotting Dwarf Corpse je mimo dungeon, u malé krypty Undercroft na jihozápadě Eastern Plaguelands.
+7498|Knihu najdeš v Dire Maul jen vzácně: padá z bossů a může ležet v Dusty Tome, knize, která se někdy v křídlech objeví. Použitím začni quest a odevzdej ho v knihovně Athenaeum.
+7499=7498
+7500=7498
+7501=7498
+7502=7498
+7503=7498
+7504=7498
+7505=7498
+7506=7498
+82084|Z dungeonu pochází jen Farraki Papyrus: padá ze Zul'Farrak Zombies a leží v Shallow Graves v části města se hřbitovem. Brky padají z owlbeastů v Hinterlands a pryskyřice z hmyzu Zukk'ash ve Feralas.
+81790|Čtyři díly ze čtyř míst. V Maraudonu hledej Grave Mound, je v něm Shimmering Grave Dust. Fiery Infernal Cores padají z infernalů ve Felwoodu a Triple-Brewed Molten Lager prodává Plugger Spazzring v hospodě Grim Guzzler v Blackrock Depths.
+96773|Oko je modrá koule hned vedle posledního bosse, kterým je Amnennar the Coldbringer. Nejdřív ho zabij a pak ať na ni všichni hned po sobě kliknou: chvilku po prvním hráči už nemusí jít vzít.
+97196=96773
+96776|Za Earth Song Falls je komnata plná bílých krystalů, kterou hlídají obři a kde stojí boss Landslide. Shard of Pure Light je na nejvyšším místě té komnaty, kousek od něj.
+96087|Tři poslední bossové: Darkmaster Gandling ve Scholomance, Baron Rivendare na konci strany service gate ve Stratholme a Grand Crusader Dathrohan, který se mění v Balnazzara, ve Scarlet Bastion na straně hlavní brány. Quest se vrací každý týden.

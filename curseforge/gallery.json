@@ -1,0 +1,60 @@
+{
+  "pages": [
+    {
+      "shot": "1.png",
+      "out": "1-every-dungeon-quest.png",
+      "title": "Every dungeon quest in one window",
+      "points": ["{QUESTS} quests, {DUNGEONS} dungeons and wings, {RAIDS} raids", "See what is done and what is left", "Made for WoW Forever"],
+      "name": "Every dungeon and raid quest in one window",
+      "caption": "All dungeons with your own progress, the quests of the selected dungeon and an overview of what to do next."
+    },
+    {
+      "shot": "2.png",
+      "out": "2-quest-chain.png",
+      "title": "The whole quest chain, step by step",
+      "points": ["A check mark for every finished step", "Key and attunement chains included", "You always know which quest comes next"],
+      "name": "Full quest chains step by step",
+      "caption": "Every step of the chain with its own state, including the long key and attunement chains."
+    },
+    {
+      "shot": "3.png",
+      "out": "3-what-to-do.png",
+      "title": "Know what to do inside",
+      "points": ["{NOTES} tips written for this addon", "Where to pick it up and turn it in", "Click a pin to set a waypoint"],
+      "name": "Tips on what to do inside the dungeon",
+      "caption": "Where the boss, chest or item is, who drops it, and where to pick up and turn in the quest."
+    },
+    {
+      "shot": "4.png",
+      "out": "4-new-forever-dungeons.png",
+      "title": "The new Forever dungeons",
+      "points": ["Blackmaw Hold, Alcaz Prison, The Shaper's Terrace and more", "Marked as New in the list", "Bosses in order for each of them"],
+      "name": "Quests of the new WoW Forever dungeons",
+      "caption": "The dungeons added in WoW Forever, with quests, tips and boss order."
+    },
+    {
+      "shot": "5.png",
+      "out": "5-raid-quests.png",
+      "title": "Raid quests too",
+      "points": ["The Barrow Deeps", "Hyjal Summit", "Onyxia's Lair", "Chains, tips and boss order"],
+      "name": "Raid quests: Barrow Deeps, Hyjal Summit, Onyxia's Lair",
+      "caption": "Quest chains and tips for the raids, including the way to the sealed bosses of the Barrow Deeps."
+    },
+    {
+      "shot": "7.png",
+      "out": "6-search.png",
+      "title": "Find any quest in a second",
+      "points": ["Type any part of its name", "The found quest is shown in the list", "One click opens it"],
+      "name": "Search for any dungeon quest",
+      "caption": "Search by dungeon or quest name and jump straight to the quest."
+    },
+    {
+      "shot": "8.png",
+      "out": "7-inside-the-dungeon.png",
+      "title": "It knows where you are",
+      "points": ["Opens on the dungeon you are in", "One chat line sums up your quests", "You can turn both off"],
+      "name": "Opens on the dungeon you are in",
+      "caption": "Inside a dungeon the window opens on its quests and one chat line tells you what is left."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+96393|Earthseer Farsen tě nejdřív pošle na Dark Iron Spies, asi 76.7, 60.7 v Dun Morogh; z jednoho z nich padá Dark Iron Map. Použij ji, vrať se a dostaneš tenhle quest. Durgen Dirgehammer je poslední boss, v Reliquary of Kings; děsí strachem celou skupinu, takže před bojem místnost vyčisti.
+96394|Afadra Dunwall stojí cestou k dungeonu: v chodbě z High Seat nesestupuj cestou dolů, ale pokračuj po schodech nahoru. Apparitions a souls jsou duchové v prvních komnatách a Faldrim Anvilmar je první boss, krouží kolem velké hrobky v Anvilmar's Rest. Stačí jeden průchod.
+96395|Ghostly Attendant stojí uvnitř dungeonu, ve druhé místnosti, hned za prvními duchy. Faldrim Anvilmar je boss v další komnatě. Quest jí odevzdej cestou ven, takže se z dungeonu neteleportuj.
+96403|Thom Filch stojí u mostu před vchodem do dungeonu. Dědictví jsou malé předměty roztroušené po celém dungeonu a nevypadají všechny stejně: kontroluj plošinky se svíčkami podél chodeb a taky stěny, židle a stoly. V trezorech poslední místnosti je jich dost pro celou skupinu.
+98423|Smlouva je kamenná deska za jedněmi z dveří trezorů v Reliquary of Kings, kulaté poslední místnosti, kde je Durgen Dirgehammer. Otevírej trezory, dokud ji nenajdeš, a použitím desky začni quest.
+92401|Tělo jménem Edward Heartweaver leží v západní části ohrazeného hřbitova, kde bojuješ s posledním bossem Rath'mael, vedle skupinky ghúlů. Vyčisti je a dojdi k tělu; klikat na něj nemusíš.
+92415|Začíná uvnitř dungeonu: klikni na Crumpled Paper vedle těla Edward Heartweaver na hřbitově, kde bojuješ s bossem Rath'mael. Dopis odnes do Stormwindu, před katedrálou čeká Orphan Matron Nightingale.
+92421|Intact Limbs padají z nemrtvých po celých ruinách. 25 kusů zabere většinu průchodu, takže prohledej každé tělo.
+92422|Rath'mael je nekromant na ohrazeném hřbitově na konci dungeonu.
+95189|Znak vypadá jako štít se dvěma zkříženými meči a objevuje se na jednom z pěti míst: na zdi za dveřmi krypty banshee (od vchodu na jih, za fontánu a doprava); nahoře na vnější zdi věže vedle pavouků; na vrcholu věže hned za bossem The Abandoned; pod schodištěm věže vpravo od bosse Bjork; nebo na zdi za místem, kde Bjork hlídkuje. Klikni na něj a použitím začni quest.
+95204=95189
+95195|První Bloodied Insignia padá z nemrtvých uvnitř; použitím začni quest. Další padají ze stejných nemrtvých a je jich dost pro celou skupinu.
+95216|Witherfang je první boss: obří pavouk, který hlídkuje v ulicích plných pavouků na začátku. Potřebný vzorek padá přímo z něj.
+95250|Captain Truman stojí uvnitř dungeonu, hned za vchodem vlevo. The Baron je druhý boss, nafouklá abominace s hákem, kterou hlídají kostliví vojáci a mágové. Jeho hlavu odevzdej Trumanovi cestou ven.
+97288|Abominable Head padá z bosse The Baron, té velké abominace. Použitím začni quest; dá se sdílet se skupinou. Potom ji odnes do Undercity, bere si ji Master Apothecary Faranell.
+97289|Polož hlavu vedle připraveného těla v místnosti hned vedle NPC Master Apothecary Faranell.
+97291|Tři pochůzky v Undercity. Toxic Skullcap má Tawny Grisette, která obchází horní okruh Trade Quarter, v úrovni flight mastera. Blisterweed utrhni z květináče za trenéry herbalismu (54.1, 49.4). Essence of Agony prodává Ezekiel Graves ve vnějším okruhu Rogues' Quarter (75.7, 51.5).
+97292|Jdi nahoru k zábradlí u masité trubky nad abominací (asi 45, 63 v Undercity) a použij tam Hissing Serum, aby na tělo steklo shora.
+95646|Highland Horror je nepovinný boss severně od Lost Dig Site, části dungeonu s klanem Dragonmaw. Oil Slimes kolem něj se dají nejdřív odtáhnout po jednom.
+95647|Ardin Grassman stojí na dřevěné plošině vedle Site of the Guardian, těsně před arénou posledního bosse. Quest u něj končí a nabídne ti Heartwoven.
+95663|Zadává ho Zaruk v Hammerfallu. Deathstalker Agent čeká v kopcích nad táborem Dragonmaw ve Wetlands, kolem 51.5, 59.3; cesta nahoru začíná u 53.2, 65.7. Quest Open the Maw nabídne až po tomhle kroku.
+95664|Relic Guardian je poslední boss, na Site of the Guardian. Spí, dokud někdo nepoužije Archival Panel vedle sloupu napravo od něj. Padá z něj Titan Relic; použitím začni quest. Relikvii pak odnes na Elder Rise v Thunder Bluffu, čeká tam Bashana Runetotem.
+95682|Zabij 2 Dragonmaw Saboteurs a 4 Dragonmaw Warders a z nepřítele Thaumaturgist vezmi Dragonmaw Dispatch; všichni jsou v Lost Dig Site, za bossem Shadetooth. Deathstalker Agent čeká venku, za malým kopcem nad táborem Dragonmaw (51.4, 59.2).
+95697|Thicket Raptor Meat padá z raptorů ve vysoké trávě Stalker's Thicket, druhé oblasti dungeonu. Když potřebuješ víc, pobíhej v trávě: vyskočí další raptoři.
+95772|Dorin Songblade pracuje ve stájích v Lakeshire, vlevo za mostem. Jeho bratr Daewyn leží ve stanu v táboře Dragonmaw v Lost Dig Site, kousek za bossem Shadetooth. Quest končí u jeho těla.
+95795|Přijmi ho u těla, kde leží Daewyn, uvnitř dungeonu a zprávu odnes do Lakeshire, čeká tam Dorin Songblade.
+95809|Zadává ho Ardin Grassman uvnitř dungeonu. Tkané srdce odnes do Menethil Harbor, čeká tam Caitlin Grassman.
+95810|Relic Guardian je poslední boss, na Site of the Guardian. Spí, dokud někdo nepoužije Archival Panel vedle sloupu napravo od něj. Padá z něj Titan Relic; použitím začni quest. Quest končí u NPC Prospector Whelgar na starých vykopávkách na západě Wetlands (38.8, 52.3), ne v dungeonu: vejdi do nich, jdi vlevo a po dlouhé rampě nahoru do jeho jeskyně.
+98815|Thicket Raptor Hides padají z raptorů ve vysoké trávě Stalker's Thicket, druhé oblasti dungeonu. Když kůže potřebuje celá skupina, pobíhejte v trávě: vyskočí další raptoři.
+98823|Muln Earthfury stojí na Skywatcher Plateau na severozápadě Mulgore. Cesta nahoru začíná u 40.2, 17.4; místo odevzdání se na mapě nemusí ukázat.
+98824|Potřebuješ Titan Relic z bosse Relic Guardian v dungeonu, ne relikvii z elitního nepřítele u starých vykopávek, kde je Whelgar. Když ti relikvie v batohu chybí, quest zruš a vezmi si ho znovu.
+92456|Fel Plants jsou velké zelené hlízy na Runeweaver Square, ve střední zahradě, kde chodí Fel Ancient. Náměstí uzavírá magická bariéra: na jeho východní straně promluv s NPC Magus Fansy Goodbringer a zmizí. Rostlina je uvnitř dungeonu, ne ve městě v otevřeném světě.
+92457|Remnants a echoes se toulají ulicemi Dalaranu a místa, kde se objeví, jsou zčásti náhodná. Na jeden průchod jich často není dost, takže zabij každého, kterého uvidíš. Quest končí venku u vchodu do kanálů, čeká tam Image of Archmage Modera.
+92458|Arcane Mote padá z posledního bosse, kterým je Shade of the Archmage. Na schodech Violet Citadel promluv s Archmage Modera: otevře portál do Violet Chamber, kde Shade čeká. S tímhle questem dostaneš i Dalaran Sewer Key.
+96984|Arcane Mote padá z posledního bosse, kterým je Shade of the Archmage. Na schodech Violet Citadel promluv s Archmage Modera: otevře portál do Violet Chamber, kde Shade čeká. S tímhle questem dostaneš i Dalaran Sewer Key. Quest končí v Tarren Mill, čeká tam Magus Wordeen Voidglare.
+92489|Ten elementál many je boss Arcanic Enigma. Hlídkuje na severovýchodě města, kolem Path of Renewal, se dvěma Mana Phantoms.
+96986|Atrexis the Grave Knight je první boss, ještě v kanálech: stojí ve vyvolávacím kruhu obklopený nemrtvými. Nejdřív vyčisti nemrtvé kolem něj.
+96987|Rexxie Copperclutch je uvnitř dungeonu: hned po vstupu zahni vpravo. The Founding of Dalaran je jedna kniha, která vyčnívá mezi policemi na vzdáleném konci Atrium of Fortune, v části plné Angry Tomes za místností s portály. Přines ji zpátky do kanálů, než odejdeš.
+96988|Cracked Sentry Cores padají z golemů Fragmented Sentry v ulicích. Někteří bojují, jiní už jsou rozbití a stačí na ně kliknout, takže hledej i vraky. Tak to celá skupina zvládne na jeden průchod.
+95775|Čtyři desky, na které je potřeba kliknout. První: drží ji socha s obří trollí lebkou těsně před posledními schody dolů z první plošiny. Druhá: za bossem Var'Taka. Třetí: v ústech velké kamenné hlavy poblíž vraku lodi, kde je Captain Dreadrise. Čtvrtá: hned za posledním bossem Min'loth the Serpent. Kůži ani uhel v batohu nepotřebuješ.
+95787=95775
+95776|Var'Taka stojí na plošině nag nahoře u schodů v jižní části města a po boku má dvě Brinescale Priestesses. Nejdřív se postarej o kněžky: léčí.
+95788|I'lalai Fetishes padají z nemrtvých trollů ve městě a počítají se celé skupině, takže stačí jeden průchod.
+95789|Voodoo-Infused Artifacts padají z pirátů Saltseer, vždy jen pro jednoho hráče. Na plnou skupinu není v jednom průchodu pirátů dost.
+95791|Captain Dreadrise obchází severní okraj středové nádrže v pirátské části a Coroners patří k jeho posádce. Krazek, který zadává oba questy Saltseer, je v nejvyšším patře hostince v Booty Bay, vedle flight mastera.
+96774|Modla padá z předposledního bosse Deathless Marrow, u oltáře v západní části města. Západ se otevře až po kliknutí na obě Glowing Pearls: jedna je za bossem Var'Taka a druhá pod lodí na břehu, kde je Captain Dreadrise.
+97130=96774
+94968|Overlord Mugg je poslední boss, ve velkém domě na samém konci pevnosti, za dvěma dlouhými mosty, kde bojuje Bossman Toof. Nejdřív se postarej o jeho dva strážce Centurion.
+94982=94968
+94972|Nar'gurk je čtvrtý boss, ogří mág ve vyvolávacím kruhu kousek pod vrcholem. Kniha padá z něj.
+94984=94972
+94973|Forma padá z ogra jménem Tunk u kovárny, hned za vlčí ohradou, kde je boss War Handler Ashka; vzít si ji může celá skupina. Použitím začni quest.
+94980=94973
+94974|Přines 4 Thick Leather a 12 Iron Bars. Na oplátku dostaneš Krol'dok Compound Key, který při dalších průchodech otevře zkratku uvnitř pevnosti.
+94981=94974
+94975|Cultist Ears padají z kultistů Twilight's Hammer uvnitř: grunts, outriders, peons a warlocks. Hodně jich stojí mimo přímou cestu, takže čisti i postranní skupinky. Quest končí mimo dungeon, asi na 33.4, 38.
+94983|Twilight Bangles padají z kultistů Twilight's Hammer uvnitř: grunts, outriders, peons a warlocks. Hodně jich stojí mimo přímou cestu, takže čisti i postranní skupinky.
+96771|Zalfan Moonshadow je elfí warlock na cestě vzhůru k bossovi Nar'gurk, těsně pod vrcholem: z cesty tam odbočuje pěšina a po ní chodí. Quest se nedá sdílet; zadává ho Ranath Nightstride v hostinci v Dalaranu.
+95262|Odpověď je až na konci: když zemře Zarla Ober, která se mění v draka Blazeroar, objeví se na zemi vedle ní Perfumed Note. Přečtením quest dokončíš a dostaneš Somber News.
+95309|Commander Folkar stojí v řetězech za třetím bossem, kterým je Katerina the Cleaner. Zabij ji a promluv s ním.
+95454|Folkar ho zadá, až bude Katerina the Cleaner mrtvá. Zabij bosse Zarla Ober, která se mění v draka Blazeroar, a pak si přečti Perfumed Note, která se objeví na zemi vedle ní.
+96369|Přijmi ho z Perfumed Note vedle posledního bosse a vrať se do místnosti, kde byla Katerina. Čeká tam Commander Folkar.
+96332|Nagy Strashaz jsou první nepřátelé dungeonu. Tidemistress Ca'zass je první boss, na konci chodby rovně od vchodu, po boku má dvě Enchantresses.
+96381=96332
+96334|Šátky padají z lidských stráží Defias, většina jich je v levé chodbě cestou k bossovi Overseer Wrex. Každý šátek dostane jen jeden hráč, takže plná skupina může potřebovat víc průchodů. Quest končí v Orgrimmaru, čeká tam Eitrigg.
+96335|Mason Connery sedí v cele v komnatě, kde je poslední boss Zarla Ober. Vezmi si jeho quest dřív, než někdo zabije bosse The Questioner, jinak se nenabídne. The Questioner je za zamčenými dveřmi poblíž vchodu, které otevře svazek klíčů z bosse Overseer Wrex. Klíč odevzdej rychle: jakmile to udělá první hráč, Mason brzy odejde.
+96337|Jdi do hostince v Moonbrook ve Westfallu (43.4, 67.9), nahoru do prostřední místnosti. Nejdřív klikni na uvolněné prkno v rohu, potom na truhlu.
+96376|Odevzdej Document Box z truhly v Moonbrook, kterou tam má Mason Connery. Místo toho ji můžeš taky prodat obchodníkovi za 25 zlatých.
+96377=96376
+96379=96376
+96772|Zarla's Journal padá z poslední bossky Zarla Ober, která se při nízkém zdraví mění v draka Blazeroar.
+92065|Varrox Bleakhoof je poslední boss. Jižně od bosse Blackmaw Behemoth je třpytivá díra, kterou seskočíš do jezírka přímo před ním. Série k tomuhle questu vyžaduje u Timbermaw aspoň reputaci Neutral.
+92066|Totem of Ursol stojí v komnatě bosse Elder Shaman Bloodmane, na straně naproti němu. Totem of Ursoc je těsně před arénou bosse Blackmaw Behemoth a hlídá ho ještě jedna skupinka. Vezmi oba, než seskočíš k poslednímu bossovi.
+92067|Flesh-Eating Lasher sedí u jezírka mezi komnatami bossů Elder Shaman Bloodmane a Blackmaw Behemoth. Krm ho Fel-Tainted Flesh, které padá z nepřátel po celém dungeonu. Dá se opakovat: za každé odevzdání dostaneš lusk s bylinami a malou šancí na peta.
+92069|Withermaw je velký medvěd ve Festering Grotto, jeskyni vlevo kousek za začátkem. Bonesnout the Unbroken je obří kanec, který chodí soutěskou pod velkým mostem; nejdřív zabij Legashi Ritualists kolem něj, každý z nich ho chrání štítem.
+92070|Feathered Charm Necklace padá náhodně ze satyrů, impů a furbolgů v dungeonu. Použitím začni quest; majitel je v Ursolanu v Azshaře.
+92343|Nordrassil Root Caps rostou na stěnách velké jeskyně samotné pevnosti, v části za visutým mostem, kam se dostaneš po prvních třech bossech. Na otevřeném prostranství na začátku nejsou. Potřebuješ deset.
+92344=92343
+96246|Váček může padnout z kteréhokoli nepřítele v dungeonu a dá se ve skupině předat. Po prvním odevzdání se quest dá opakovat za reputaci u Timbermaw.
+97327=96246
+97173|Padá z bosse Elder Shaman Bloodmane. Jeho široká komnata je skoro na dně pevnosti; než na něj zaútočíš, vyčisti Devotees kolem něj.
+97198=97173
+99187|Relikviář padá z bosse Elder Shaman Bloodmane. Jeho široká komnata je skoro na dně pevnosti; než na něj zaútočíš, vyčisti Devotees kolem něj.
+95790|Začíná od Torn Field Journal v opuštěném táboře na břehu jezírka přímo pod startovní římsou: seskoč k němu. Stránky padají z ravasaurů v kráteru.
+95924|Ravasaur Matriarchs a Ironhide Ravasaurs jsou běžní raptoři v kráteru. Venomridge je boss v dehtových jámách, kousek jižně od Achromatic Crystal.
+95925|Cartographer's Kit použij na pěti místech: Pillar of Assimilation, středová stavba, kde se vyvolává poslední boss; Achromatic Crystal v jižních dehtových jámách; Western Gates, kde začíná cesta Titanosaura; Regrowth Vestibule, severní jeskyně se zeleným panelem; a Unearthed Stone Watcher u vodopádů východně od Western Gates.
+95926|Achromatic Crystal stojí uprostřed jižních dehtových jam. Drained Crystal Fragment leží hned vedle něj.
+95928|U každého ze čtyř Archival Panels leží jeden úlomek krystalu: nahoře na západní horské cestě, v jeskyni za levým vodopádem na severu, v jeskyni za horskou branou a za bossem Venomridge kousek jižně od Achromatic Crystal.
+97049|Seeping Slimes jsou malé slizy kolem dehtových jam na jihu kráteru, poblíž Achromatic Crystal.
+1442|Jen pro paladiny. Vezmi si ho, než odejdeš z Auberdine, zpátky je to daleko. Corrupted Kor Gem padá z nag v Blackfathom Deeps a těsně před nimi, ne ze satyrů. Vyčištěný drahokam potřebuješ pro The Test of Righteousness.
+5305|Jen pro blacksmithy. Dokončením se staneš Master Hammersmith a cesty sekery a meče se ti navždy zavřou. Na straně hlavní brány Stratholme hledej ve Scarlet Bastion pergamen Blacksmithing Plans, ještě před bossem Cannon Master Willey. Kliknutí vyvolá hned vedle tebe nepřítele Crimson Hammersmith, takže nejdřív vyčisti místnost a svolej skupinu.
+5306|Jen pro blacksmithy. Dokončením se staneš Master Axesmith a cesty kladiva a meče se ti navždy zavřou. Shadow Hunter Vosh'gajin je trollí bosska v Lower Blackrock Spire. Zaklíná hráče kouzlem hex, tak měj připravený dispel. Vezmi její snakestone a odnes ho do Everlooku, čeká tam Kilram.
+5307|Jen pro blacksmithy. Dokončením se staneš Master Swordsmith a cesty kladiva a sekery se ti navždy zavřou. Do Stratholme vejdi přes service gate a jdi k prvnímu zikkuratu, kde čeká Baroness Anastari. Blacksmithing Plans leží na zemi vpravo od jeho schodů. Kliknutí vyvolá nepřítele Black Guard Swordsmith; zabij ho kvůli insignii.
+5505|Poslední krok série o klíč, Skeleton Key dostaneš na místě. Kroky před ním: 15 Skeletal Fragments z kostlivců v Andorhalu, forma od obchodníka Krinkle Goodsteel v Gadgetzanu, vykování klíče na Fire Plume Ridge v Un'Goro Crater a Araj's Scarab z bosse Araj the Summoner uprostřed Andorhalu. Na něj vezmi skupinu. Jeden klíč otevře dveře celé partě.
+5511=5505
+7649|Jen pro blacksmithy. Každý svazek má dvě poloviny, horní a dolní, které padají z nepřátel v dungeonech vysoké úrovně. Pravým klikem na jednu z nich je svážeš do knihy a ta začne tenhle quest. Odevzdej ji v knihovně Dire Maul, bere si ji Lorekeeper Lydros. Vytrhne z ní pro tebe jednu stránku, která je plánem na kus zbroje Enchanted Thorium.
+7650=7649
+7651=7649
+8258|Jen pro šamany Hordy. Divination Scryer odnes do místnosti bosse Rattlegore ve sklepě Scholomance, vyčisti ji a sejděte se v rohu. Po položení scryeru přijdou čtyři vlny duchů skoro bez přestávky a každou končí pojmenovaný Aspect. Po té poslední se objeví Death Knight Darkreaver. Nech si na něj lektvary a vezmi jeho hlavu.
+84377|V Upper Blackrock Spire zabij bosse Warchief Rend Blackhand, vezmi jeho hlavu a použitím začni quest. Pak ji odnes do Stormwindu, čeká tam Master Mathias Shaw.
+97883|Hlavu odnes k branám Stormwindu, čeká tam Major Mattingly. Odevzdáním dostane celé město buff Might of Stormwind, tak to předem řekni guildě.
+97182|Jen pro paladiny Hordy, část série o chargera. Nejdřív získej Manna-Enriched Horse Feed: Nathanos Blightcaller v Eastern Plaguelands chce 20 Enriched Manna Biscuits od quartermastera Argent Dawn a 50 zlatých. V Dire Maul West zabij bosse Tendris Warpwood. Po nádvoří pak chodí Ancient Equine Spirit; promluv s ním, když máš krmivo v batohu.
+97183|Požehnaný postroj odnes zpátky do Bandarion Keep v Tirisfal Glades, čeká tam Danitha Morr. Vezmi s sebou i Pristine Black Diamond a Azerothian Diamond, chce je další krok.
+98969|Loren ho nabídne, jen když máš v batohu zkaženou helmu z Onyxie. Přijď k němu, zavolá si tě, a projdi celý rozhovor. Obě oči jsou v Upper Blackrock Spire: jedno padá z bosse Warchief Rend Blackhand cestou nahoru, druhé z bosse General Drakkisath na konci. Podle hráčů padají obě pokaždé, takže stačí jeden celý průchod. Loren pak helmu promění v kus tier 1 pro tvoje povolání.
+98970=98969
+98974=98969
+98979|Loren ho nabídne, jen když máš v batohu zkažené nárameníky z bosse Kathris v Hyjal Summit. Potřebuješ obě půlky Stratholme. Mantle of the Grand Crusader padá z bosse Grand Crusader Dathrohan, který se mění v Balnazzara, na straně hlavní brány. Shattered Pauldron of Rivendare padá z bosse Baron Rivendare na straně service gate. Obojí prý padá jistě, takže počítej se dvěma průchody nebo jedním dlouhým.
+98981=98979
+99004=98979
+99008|Loren ho nabídne, jen když máš v batohu zkažené rukavice z bosse Ravus v Barrow Deeps. Jdi do Dire Maul West a vypni pět krystalových pylonů, tím zmizí bariéra, za kterou je Immol'thar. Zabij ho kvůli jedné lahvičce krve a odnes ji zpátky na Mount Hyjal.
+99010=99008
+99015=99008
+99019|Loren ho nabídne, jen když máš v batohu zkažený chestguard z bosse Wild King v Hyjal Summit. Obě srdce jsou v The Shaper's Terrace: jedno padá z bosse Direhorn Matriarch, Stone Heart of the Watcher z poslední bossky Nanaya. Stačí jeden celý průchod.
+99020=99019
+99025=99019
+99027|Loren ho nabídne, jen když máš v batohu zkažené kalhoty z Cache of the Wardens v Barrow Deeps. Korunní klenoty leží v truhle Gordok Tribute v Dire Maul North, která se objeví, když padne King Gordok. Čím víc jeho stráží necháš naživu, tím lepší truhla, takže pokud to skupina zvládne, udělejte tribute run. Zatím nikdo nepotvrdil, jestli klenoty můžou být i ve slabší truhle.
+99030=99027
+99033=99027
+99036|Loren ho nabídne, jen když máš v batohu zkažené boty z bosse Tracker Stillwind v Hyjal Summit. Ve Scholomance zabij bosse Ras Frostwhisper kvůli Everfrost Sample a bosse Darkmaster Gandling kvůli pečetnímu prstenu. Pokud máš i The Lich, Ras Frostwhisper, neměň Rase ve stejném průchodu v člověka: jeden hráč hlásil, že z něj pak vzorek nepadl.
+99039=99036
+99042=99036
+96265|Z každého z prvních pěti bossů padá jeden zkažený střep. Všech pět spoj do Corrupted Gemstone, ten začne tenhle quest. Střepy se dají v raidu předávat, hotový drahokam ne, takže ať je spojí hráč, který už má u The Watchers reputaci Honored. Další krok ji vyžaduje.
+96266|Thera ho zadá, až když máš u The Watchers reputaci Honored. Přines 2 Arcanite Bars, Greater Eternal Essence a Intricate Filigree. Filigree prodává quartermaster vedle ní za 200 zlatých nebo víc.
+97252|Thera ti předá Brooch of the Wardens. Otevírá zapečetěné dveře v Barrow Deeps, za kterými čekají Del'lynar Songwood, Ravus and Darlissa a Sonya Darkhallow. Na celý raid stačí jedna brož.
+97267|Soška padá náhodně z nepřátel v Barrow Deeps. Použitím začni quest a odevzdej ho ve Winterspringu, Thera Duskwhisper stojí vedle quartermastera. Dá 1 500 reputace u The Watchers, ale jen jednou na postavu.
+97269|Sonya's Darkened Glaive padá z bossky Sonya Darkhallow za dveřmi na brož v Barrow Deeps, i když ne pokaždé. Vezmi si ji do ruky a nejdřív promluv na Mount Hyjal s NPC Maerion Thaelemaches (63.3, 25.8). Odtud tě cesta vede do knihovny Dire Maul, kde je Lorekeeper Lydros. Při rozhovoru s ním měj glaive pořád v ruce.
+96769|Lydros už s tou čepelí nechce nic mít. Vrať se na Mount Hyjal, čeká tam Maerion Thaelemaches.
+97272|Promluv znovu s NPC Maerion Thaelemaches a poslechni si všechno až do konce. Cesta pak vede zpátky do Barrow Deeps za démonem, který za zkažeností stojí.
+97273|Měj glaive v ruce po celý boj. Poraz bossku Sonya Darkhallow, zaměř její tělo a sešli na ni jakékoli oživovací kouzlo. Po krátkém rozhovoru otevře cestu ke skrytému poslednímu bossovi, kterým je Umbrinoth. Jeho pomocníky zabíjej touhle glaive, tím ji nabiješ, a teprve pak ho doraž. Odměnou je Quel'Shalla, the Perfect Darkness.
+93314|Jereman stojí uvnitř raidu, dole u spirálové rampy, která vede k bossům Council of Thorns. Oblast se počítá jako prozkoumaná, když padne její poslední boss: Sylvestris Dusksong ve Verdant Labyrinth, Kathris the Haunted v Undergrove a Tracker Stillwind v Southern Peaks. Projít křídlem, které už je vyčištěné, nestačí.
+99600|Cesta dolů se otevře, až budou vyčištěná všechna tři křídla. Rootspire se počítá jako prozkoumaný, když padne Nythus the Dreambound.
+99602|Zabij posledního bosse raidu, kterým je Valdrus Blackthorne, Wild King. Jereman si quest bere uvnitř, takže s ní promluv, než odejdeš.
+96494|Do raidu vstupovat nemusíš. Dojeď na samý východní okraj vrcholu, asi 84, 34 na mapě; cíl se splní, jakmile budeš blízko portálu.

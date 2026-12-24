@@ -1,0 +1,128 @@
+RFC|Krátká jeskyně pod Orgrimmarem, vchod je v Cleft of Shadow. Všechny questy tu patří Hordě, berou se v Orgrimmaru, Thunder Bluffu a Undercity a na všechny stačí jeden přímý průchod.
+HOT|Novinka ve Foreveru. Trpasličí hrobka pod Old Ironforge. V Ironforge jdi do trůnního sálu High Seat, zahni vlevo do chodby plné pavučin (43.5, 52.0) a cestou sejdi dolů k mostu. Drž se cesty, láva pod ní zabíjí. V praxi je to dungeon pro Alianci.
+WC|Velké jeskynní bludiště v Barrens, jihozápadně od Crossroads. Jeskyně před vířícím portálem patří k otevřenému světu a část questových cílů (kůže deviate zvířat, ectoplasmy, Mad Magglish, Serpentbloom) je už tam. Nalpak a Ebru jsou schovaní v malé jeskyni nad vchodem: vylez na kopec a vejdi okem skály ve tvaru lebky.
+ROL|Novinka ve Foreveru. Ruiny nad Undercity, které drží Scourge. Portál je v ruinách na povrchu (asi 70, 10 na mapě Undercity), takže nemusíš k výtahům. Questy Hordy se berou venku, všechny questy Aliance začínají uvnitř. Dva bossové jsou eventy: Viktor the Vile přijde, když zapálíš krb v domě u hřbitova, a The Abandoned, když se dotkneš sochy na Market Square.
+VC|Deadmines pod vesnicí Moonbrook ve Westfallu. Důlní chodby před portálem patří k otevřenému světu a jsou v nich nemrtví horníci pro dva questy ze Stormwindu. Uvnitř vede jediná cesta z dolu až k VanCleefově lodi.
+SFK|Arugalova pevnost nad vesnicí Pyrewood v Silverpine Forest. Přímá cesta vzhůru z nádvoří až do Arugalovy věže. Běžné questy tu má Horda, hráči Aliance sem chodí hlavně kvůli questům pro povolání.
+BFD|Vchod je na dně ruin na pobřeží Zoram Strand v Ashenvale. Chodby před portálem patří k otevřenému světu a najdeš v nich safíry, nagy se vzkazem a satyry pro několik questů. Uvnitř bojuješ nejdřív s nagami, pak s kultem Twilight's Hammer a cesta končí u bosse Aku'mai.
+STOCK|Vězení v Mage Quarter ve Stormwindu. Je malé: tři chodby s celami. Všechny questy jsou jen pro Alianci a splní je jedno úplné vyčištění všech cel.
+ESW|Novinka ve Foreveru. Skryté vykopávky na vrchovině ve Wetlands. Klikatá cesta začíná vlevo od Thelgen Rock (53.9, 65.4) a stoupá k portálu na 48.1, 56.5. Uvnitř projdeš močálem Lost Marsh s krokolisky, vysokou trávou Stalker's Thicket a táborem Dragonmaw v Lost Dig Site a skončíš na Site of the Guardian.
+DAL|Novinka ve Foreveru. Obě frakce vstupují kanály na silverpinské straně Dalaranu (69.3, 45.6) a dveře chtějí Dalaran Sewer Key. Dává ho Image of Archmage Modera u vchodu s questem Heart of Disruption: Aliance k němu nejdřív potřebuje An Alarming Request od Emissary Jaques v Southshore, Horda sérii od Magus Wordeen Voidglare v Tarren Mill. Uvnitř vedou kanály nahoru do ulic, kde se dají bossové před Violet Citadel brát v libovolném pořadí.
+GNOMER|Západně od Brewnall Village v Dun Morogh. Horda se sem dostane teleportem z Booty Bay (quest zadává Sovik v Orgrimmaru, potom Scooty). Horní haly před portálem patří k otevřenému světu a už v nich je Techbot, první automat na děrné štítky a spousta robotů.
+RFK|Trnité bludiště quilboarů na úplném jihu Barrens. Cesta vede dokola a končí u bosse Charlga Razorflank. Oba zadavatelé questů uvnitř, Willix the Importer a Heralath Fallowbrook, stojí hned za ní.
+SMGY|Graveyard je první a nejkratší křídlo Scarlet Monastery v Tirisfal Glades. Klíč nepotřebuješ.
+SMLIB|Library nevyžaduje klíč. Jsou tu knihy pro několik questů a v truhle bosse Arcanist Doan na konci leží Scarlet Key, který otevírá křídla Armory a Cathedral.
+DC|Novinka ve Foreveru. Potopené trollí město, které se vynořilo u pobřeží Stranglethornu. Vchod je podvodní jeskyně s velkou kamennou deskou, za Vile Reef asi na 21.4, 27.9, západně od Grom'golu. Za prvním bossem se město točí kolem středové nádrže: na jihu jsou nagy, na severu piráti Saltseer. Klikni na Glowing Pearl za bossem Var'Taka a na druhou pod lodí, kterou velí Captain Dreadrise. Tím se otevře západní část s posledními dvěma bossy.
+SMARM|Armory vyžaduje Scarlet Key z konce křídla Library (nebo rogue, který zámek odemkne). Na konci čeká Herod.
+RFD|Hned vedle Razorfen Kraul, na hranici Barrens a Thousand Needles. Několik questových cílů je venku mezi stany a trny před portálem. Uvnitř cesta stoupá ve spirále k bossovi Amnennar the Coldbringer.
+SMCATH|Cathedral vyžaduje Scarlet Key z konce křídla Library (nebo rogue, který zámek odemkne). Na konci bojují v kapli Mograine a Whitemane.
+KS|Novinka ve Foreveru. Ogří pevnost kultu Twilight's Hammer v Riverglades, nové zóně mezi Redridge a Badlands. Vchod je jeskyně západně od velké brány pevnosti, na kopci nad Sunnyglade (37.5, 37.5). Cesta stoupá z lomu přes dvůr, kde bránu otevře až smrt bosse Twilight Commander Zarmok, kolem vlčí ohrady a kovárny na vrchol a končí za dvěma dlouhými mosty.
+ULD|Trpasličí vykopávky na severu Badlands. Chodby před portálem patří k otevřenému světu a je v nich hodně questových cílů (urny, truhly, Hammertoe Grez). Zadní vchod v Dustwind Gulch vede blízko konce dungeonu.
+ZF|Trollí město na severozápadě Tanaris. Je pod širým nebem a cesta v něm vede dokola kolem středové pyramidy. K vyvolání bosse Gahz'rilla potřebuješ Mallet of Zul'Farrak z Hinterlands.
+MARA|Ve Valley of Spears v Desolace. Oranžový a fialový vchod se spojují u bosse Celebras; později tě Scepter of Celebras přenese rovnou do vnitřní části. Hodně questových cílů je v jeskyních před portály.
+AP|Novinka ve Foreveru. Skryté vězení pod ostrovem Alcaz Island u pobřeží Dustwallow Marsh. Od mola jdi vlevo do kopce k velké budově, portál je v jejím sklepě (asi 75, 15). Od vchodu se rozbíhají chodby s celami: rovně k bossovi Tidemistress Ca'zass, vlevo k bossovi Overseer Wrex, jehož svazek klíčů otevře pravou stranu s dalšími bossy.
+ST|Temple of Atal'Hakkar stojí v jezeře uprostřed Swamp of Sorrows. Ponoř se a projdi vnějšími chodbami k portálu. Uvnitř je spodní kruh se sochami, horní kruh se šesti trollími minibossy a pak Jammal'an a draci.
+BRD|Cesta vede přes Blackrock Mountain: po řetězu dolů do Molten Span. Dungeon je obrovský, tak se nejdřív rozhodni, kterou část potřebuješ: Detention Block, Ring of Law, Shadowforge City s hospodou Grim Guzzler, nebo císaře až na konci.
+DME|Východní křídlo Dire Maul ve Feralas, Warpwood Quarter, plné satyrů a zkažených rostlin. Od vchodu honíš impa jménem Pusillin, má Crescent Key, který otevírá obě další křídla.
+LBRS|Spodní polovina Blackrock Spire, vchod je z balkonu vysoko uvnitř Blackrock Mountain. Je dlouhá: ogrové, trollové, pavouci, doupě worgů a na konci Overlord Wyrmthalak.
+BMH|Novinka ve Foreveru. Obrovské město furbolgů pod horami Azshary. Chodba začíná asi na 38.7, 33.4 a portál je hluboko uvnitř. V Blackmaw Grove, otevřené vesnici na začátku, se dá jezdit na mountu. První tři bossové jsou v postranních částech kolem ní. Potom vede visutý most do samotné pevnosti, kde na konci čeká Varrox Bleakhoof.
+DMW|Západní křídlo Dire Maul, Capital Gardens, vyžaduje Crescent Key. Končí ve vězení, kde je Immol'thar, a v knihovně Athenaeum, kde se odevzdává hodně questů z Dire Maul.
+DMN|Severní křídlo Dire Maul, Gordok Commons, vyžaduje Crescent Key. Je to křídlo ogrů; když necháš stráže naživu a zabiješ jen bosse King Gordok, dostaneš tribute truhlu. Vede odsud i cesta do knihovny Athenaeum.
+STRATM|Hlavní brána vede do části Stratholme, kterou pořád drží Scarlet Crusade, a končí ve Scarlet Bastion. Obě strany patří ke stejné instanci a uvnitř jsou propojené.
+STRATS|Service gate na východě vede do nemrtvé části Stratholme: tři zikkuraty, náměstí u jatek a Baron Rivendare. Brána vyžaduje Key to the City, nebo někoho, kdo ji otevře zevnitř.
+SCHOLO|Na ostrově Caer Darrow ve Western Plaguelands. Dveře vyžadují Skeleton Key, nebo rogue či blacksmitha, který je umí otevřít.
+SHT|Novinka ve Foreveru. Otevřený titánský kráter na kopci nad Marshal's Refuge v Un'Goro (48.1, 6.1). Uvnitř se dá jezdit na mountu a bossové se dají brát v libovolném pořadí; dobře funguje jedno kolo po směru hodinových ručiček. Čtyři Archival Panels chtějí každý 15 Power Crystals jedné barvy, stejných jako v Un'Goro Crater, a přivolají bosse. Když jsou hotové všechny čtyři, Titan Panel na Pillar of Assimilation vyvolá poslední bossku jménem Nanaya.
+UBRS|Horní polovina Blackrock Spire je dungeon pro 10 hráčů. Jeden z nich potřebuje Seal of Ascension, aby otevřel dveře za vstupní halou.
+ONY|Onyxia's Lair je ve Wyrmbog v Dustwallow Marsh. Každý člen raidu potřebuje Drakefire Amulet. Aliance ho získá přes sérii s Marshalem Windsorem, Horda přes Warlord's Command a Rexxara; obě končí u bosse General Drakkisath v Upper Blackrock Spire.
+BD|Raid pro deset hráčů pod Mount Hyjal, vstupní quest není potřeba. Vedou do něj tři cesty: kopce na východě Mount Hyjal, Ruins of Kel'Theril ve Winterspringu, kde je prvním bossem Chillhowl, a portál za posledním bossem Blackmaw Hold, kterým je Varrox Bleakhoof. Prvních pět bossů je přístupných každému. Další čekají za zapečetěnými dveřmi, které chtějí Brooch of the Wardens, viz Secret of the Barrow Deeps. Umbrinoth je skrytý poslední boss: až Sonya Darkhallow padne, sešli na ni oživovací kouzlo.
+HS|Raid pro dvacet hráčů na vrcholu Mount Hyjal, vstupní quest není potřeba. Cestu dovnitř hlídá Bandalar. Za ním se otevřou tři křídla, která se dají čistit v libovolném pořadí: Verdant Labyrinth na východě, Undergrove na severu a Southern Peaks na jihu. Až padne všech devět bossů v křídlech, otevře se cesta dolů do Rootspire, kde čekají Council of Thorns, Nythus the Dreambound a Wild King.
+5723|Ragefire Troggs a Ragefire Shaman jsou v prvních chodbách a v jeskyni hned za vchodem. Oba počty budeš mít nejspíš hotové, ještě než dojdeš k lávě.
+5722|Na trojitém rozcestí na konci troggích jeskyní jdi pravou cestou do kopce, leží tam tělo jménem Maur Grimtotem. Kliknutím na něj tenhle quest dokončíš a rovnou dostaneš navazující.
+5724|Přijmi ho u těla Maur Grimtotem uvnitř dungeonu, hned jak ho najdeš. Brašnu pak odnes zpátky na Elder Rise v Thunder Bluffu, čeká tam Rahauro.
+5725|Obě knihy padají ze Searing Blade Cultists a Searing Blade Warlocks ve druhé půlce jeskyně, za bossem Taragaman. Nepadají vždycky, takže zabij každou skupinku kultistů.
+5728|Jergosh the Invoker stojí v síni Searing Blade skoro na konci. Bazzalan čeká na římse nad ním, po prvním bossovi vyjdi po rampě nahoru. Thrall quest nabídne až po dřívějších krocích Hidden Enemies, které zadává Neeru Fireblade.
+5761|Taragaman the Hungerer stojí na vyvýšené skále uprostřed lávové jeskyně. Vyhazuje hráče do vzduchu, tak s ním bojuj dál od okraje lávy.
+914|Zabij čtyři Druids of the Fang a z každého vezmi drahokam. Všichni čtyři musí stejně padnout, než Disciple of Naralex spustí závěrečný event, takže úplný průchod quest splní vždycky.
+959|Mad Magglish je goblin ve stealthu v jeskyni před portálem, ne uvnitř dungeonu. Objevuje se na několika místech v postranních chodbách u vchodu; projdi slepé uličky, dokud ho nenajdeš.
+962|Serpentbloom je vysoká rostlina s červenou špičkou. Pár jich roste v jeskyni před portálem, mnohem víc uvnitř, většinou u vody.
+1486|Kůže padají z deviate raptorů, krokolisků a dalších deviate zvířat v jeskyni před portálem i uvnitř. 20 kůží zabere velkou část průchodu, takže prohledej každé tělo.
+1487|Všechny čtyři druhy žijí uvnitř instance. Ravagers a Vipers jsou v první půlce, Shamblers a Dreadfangs hlouběji, cestou k bossům Lord Pythas a Lord Serpentis. Úplný průchod pokryje všechny.
+1491|Wailing Essence padá z ectoplasem, plovoucích slizů. Pár jich je v jeskyni před portálem, většina uvnitř instance.
+6981|Glowing Shard padá z bosse Mutanus the Devourer na konci eventu s Naralexem. Až budou mrtví všichni čtyři vůdci Fang, promluv u vchodu s Disciple of Naralex a cestou ho chraň. Použitím střepu quest začneš. Ukaž ho v Ratchetu, čeká tam Sputtervalve, a pak ho odnes na kopec nad jeskyní, kde stojí Falla Sagewind.
+166|Edwin VanCleef je poslední boss, v kajutě na horní palubě lodi. Během boje si zavolá dva Defias Blackguards. Je to poslední krok dlouhé série z Westfallu, kterou zadává Gryan Stoutmantle.
+167|Foreman Thistlenettle je jeden z nemrtvých v důlních chodbách před portálem, ne uvnitř dungeonu. Zabij ho a vezmi odznak.
+168|Miners' Union Cards padají z nemrtvých horníků v chodbách před portálem (Skeletal Miners, Undead Excavators, Undead Dynamiters).
+214|Šátky padají ze všech Defias: z těch v chodbách před portálem i ze všech uvnitř. Těch 10 máš obvykle dřív, než dojdeš k bossovi Sneed.
+373|Z bosse Edwin VanCleef vezmi An Unsent Letter a použitím začni quest. Dopis pak odnes do Stormwindu, bere si ho Baros Alexston.
+1654|Čtyři věci ze čtyř míst. Whitestone Oak Lumber padá z Goblin Woodcarvers v Mast Room v Deadmines, hned za bossem Sneed's Shredder. Jordan's Smithing Hammer leží v Shadowfang Keep. Zásilka rudy a Kor Gem chtějí každá malý quest navíc: první zadává Bailor Stonehand v Thelsamaru, druhý Thundris Windweaver v Auberdine, který tě pošle za nagami k Blackfathom Deeps.
+2040|Sneed's Shredder je druhý boss, v Mast Room za prvními velkými dveřmi. Gnoam Sprecklesprocket padá ze samotného shredderu, dřív než z něj vyskočí Sneed.
+92753|Výheň je v Goblin Foundry, místnosti bosse Gilnid. Extra-Destructive Explosives použij u výhně uprostřed místnosti, počítá se to celé skupině. Potom nepoužívej hearthstone: odejdi chodbou za VanCleefovou lodí, která ústí na pobřeží Westfallu, kde čeká Alba Fairmoon.
+95036|Trevan Rol chce tři věci; dokud je sbíráš, nech si jeho vzkaz v batohu. Whitestone Oak Lumber padá z goblinů v místnosti bosse Sneed v Deadmines. Enchanted Silver Ingot leží na třpytivém stole vedle Arugala na konci Shadowfang Keep; jsou jen čtyři a neobnovují se. Purified Kor Gem získáš přes quest Seeking the Kor Gem, který zadává Ulric Frostveil na Zoram Strand: padá z kouzlících nag před Blackfathom Deeps.
+1013|The Book of Ur stojí v knihovně na levé stěně místnosti, kde bojuješ s bossem Fenrus the Devourer.
+1014|Archmage Arugal je poslední boss na vrcholu pevnosti. Teleportuje se po své komnatě a jednoho hráče mění ve worgena, kterého ovládá.
+1098|Deathstalker Adamant sedí v cele vedle prvního bosse, kterým je Rethilgore; když s ním promluvíš, otevře i dveře na nádvoří. Deathstalker Vincent leží na zemi na nádvoří hned za nimi. Rozhovorem s ním quest dokončíš.
+1740|Large Soran'ruk Fragment padá ze Shadowfang Darksouls, stínových duchů v horních chodbách Shadowfang Keep. Tři malé úlomky padají z Twilight Acolytes v části Blackfathom Deeps, kterou drží Twilight's Hammer.
+78261|Sólo úkol: vejdi do Shadowfang Keep bez skupiny a drž se ve stealthu. Poloviny klíče mají u sebe dva elitní nepřátelé navíc: Gemela v jídelně, kde je Baron Silverlaine, a Gefell o kus dál, vpravo nahoře u schodů. Oba okraď, poloviny spoj do Twin Key a otevři truhlu ve stájích na nádvoří. Otevření stealth zruší, tak se drž dál od stráží.
+971|Rukopis je v Pitted Iron Chest pod vodou. Jak vejdeš do Pool of Ask'ar, jeskyně, kde chodí Ghamoo-ra, zahni hned doprava: truhla leží na dně výklenku na severním konci a hlídá ji pár nag.
+1198|Argent Guard Thaelrid leží zraněný uvnitř dungeonu, v části Twilight's Hammer za bossem Gelihast. Rozhovorem s ním quest dokončíš a nabídne ti Blackfathom Villainy.
+1199|Twilight Pendants padají ze všech kultistů Twilight's Hammer ve druhé půlce dungeonu, za bossem Gelihast. Deset přívěsků zabere většinu té části.
+1200|Zadá ho Argent Guard Thaelrid uvnitř dungeonu. Twilight Lord Kelris stojí v Moonshrine Sanctum před posledními dveřmi. Po jeho smrti zapal čtyři ohniště, tím se otevře cesta k bossovi Aku'mai.
+6561=1200
+1275|Corrupted Brain Stems padají ze satyrů a nag v chodbách před portálem a z většiny nag a satyrů uvnitř. Sbírej je už cestou dovnitř.
+6563|Sapphires of Aku'Mai jsou modré krystaly na stěnách chodeb před portálem. Nasbírej všech 20, než vejdeš dovnitř.
+6564|Damp Note padá z Blackfathom Tide Priestesses v chodbách před portálem. Použitím začni quest a odnes ji na Zoram'gar Outpost, bere si ji Je'neu Sancrea.
+6565|Lorgus Jett je šaman Twilight's Hammer ve druhé půlce dungeonu. Mezi bossy Gelihast a Kelris má několik možných míst, takže zkontroluj každou postranní místnost.
+6921|Fathom Stone je kamenná deska pod vodou v Moonshrine Ruins, pod dlouhou lávkou, která vede k bossovi Kelris. Otevřením získáš Fathom Core a vyvoláš bosse Baron Aquanis.
+6922|Baron Aquanis se objeví, když kvůli questu Amongst the Ruins otevřeš Fathom Stone. Zabij ho, vezmi Strange Water Globe a použitím začni tenhle quest.
+377|Dextren Ward je jeden z pojmenovaných vězňů a sedí v cele. Stockade je malé: otevři a vyčisti každou celu a potkáš ho.
+378|Kam Deepfury je trpaslík Dark Iron mezi pojmenovanými vězni. Motley Garmason ho nabídne, až budeš mít The Dark Iron War z Dun Modr.
+386|Targorr the Dread je orc mezi pojmenovanými vězni. Sedí v cele, takže cestou otevři a vyčisti každou.
+387|Tři druhy Defias jsou rozesetí po všech chodbách. Úplné vyčištění vězení dá všechny počty.
+388|Red Wool Bandanas padají ze všech Defias ve Stockade. Deset jich obvykle zabere většinu průchodu.
+391|Bazil Thredd čeká v cele na konci jedné z chodeb. Quest se otevře, až projdeš stormwindskou sérii s dopisem The Unsent Letter z bosse VanCleef.
+2841|Kombinace k sejfu padá z posledního bosse, kterým je Mekgineer Thermaplugg. Thermaplugg's Safe s plány stojí v jeho místnosti.
+2843|Scooty potřebuje chvilku, než transponder seřídí. Teleportační plošina v Booty Bay tě pak přenese rovnou do Gnomereganu, tak se tam Horda dostává.
+2904|Kernobee je v postranní místnosti za Clean Room, poblíž druhého automatu na děrné štítky. Doveď ho zpátky k hlavnímu vchodu do instance (Clockwerk Run); z dungeonu s ním odcházet nemusíš. Potom se ohlas v Booty Bay, quest končí u Scooty.
+2922|Techbot chodí v otevřených halách Gnomereganu před portálem, na západní straně. Znič ho a vezmi paměťové jádro.
+2924|Essential Artificials jsou v Artificial Extrapolators, malých strojích rozmístěných po instanci. Otevři každý, který mineš; potřebuješ 12 kusů.
+2926|Empty Leaden Collection Phial použij na živého nepřítele Irradiated Invader nebo Irradiated Pillager. Invaders chodí už v halách před portálem, takže tuhle část zvládneš i bez vstupu do dungeonu.
+2962|Heavy Leaden Collection Phial použij na Irradiated Slimes, Irradiated Horrors nebo Corrosive Lurkers uvnitř instance, v okolí bosse Viscous Fallout. Vzorek se po krátké době rozloží, takže ho naber na konci průchodu a jdi rovnou zpátky do Kharanosu.
+2928|Robo-mechanical Guts padají ze všech robotů v Gnomereganu, v halách před portálem i uvnitř. 24 kusů se během běžného průchodu nasbírá.
+2929|Mekgineer Thermaplugg je poslední boss. Během boje se u stěn zapínají stroje na bomby: někdo musí mačkat tlačítka na jejich bocích a vypínat je.
+2930|Řada čtyř strojů. White Punch Cards padají z nepřátel v Gnomereganu a okolí. Matrix Punchograph 3005-A stojí v halách před portálem a mění bílou kartu na žlutou. 3005-B je uvnitř za Clean Room, 3005-C vedle bosse Electrocutioner 6000 a 3005-D poblíž bosse Thermaplugg; ten poslední vydá Prismatic Punch Card.
+2945|Grime-Encrusted Ring padá z Dark Iron Agents ke konci dungeonu. Vyčisti ho ve stroji Sparklematic 5200 v Clean Room, stojí to 3 stříbrné.
+2947|Až Sparklematic prsten vyčistí, můžeš si ho nechat, nebo ho v Ironforge odevzdat (Talvash del Kissel) za jinou odměnu a navazující quest.
+2949|Až Sparklematic prsten vyčistí, můžeš si ho nechat, nebo ho v Orgrimmaru odevzdat (Nogg) za jinou odměnu a navazující quest.
+2951|Grime-Encrusted Objects padají z většiny nepřátel v Gnomereganu. Vlož jeden do stroje Sparklematic 5200 v Clean Room spolu se 3 stříbrnými.
+2952=2951
+2953|Opakovatelná verze: každý další Grime-Encrusted Object a 3 stříbrné dají další krabici s odměnou.
+1101|Charlga Razorflank je poslední boss, na konci okruhu.
+1102=1101
+1109|Kraul Guano padá z Kraul Bats a Greater Kraul Bats v netopýří jeskyni mimo hlavní cestu. Stačí jedna hromádka.
+1142|Heralath Fallowbrook stojí úplně na konci, za bossem Charlga Razorflank a vedle NPC Willix. Přívěsek padá náhodně z quilboarů uvnitř, takže ho hledej při dalším průchodu od začátku, nebo po přijetí questu zabíjej dál. Quest končí v Darnassu, kde čeká Treshala Fallowbrook.
+1144|Willix stojí na konci, za bossem Charlga Razorflank. Doprovoď ho stejnou cestou zpátky ven a drž se u něj: když utečeš moc dopředu nebo zůstaneš pozadu, quest selže.
+1221|V Ratchetu vezmi Crate with Holes, Snufflenose Command Stick a příručku, leží vedle NPC Mebok Mizzyrix. V Kraulu jdi na první křižovatce vlevo, otevři tam bednu a na gophera použij command stick. Doběhne k zahrabané hlíze a vyhrabe ji; opakuj, dokud jich nemáš dost.
+1701|Z dungeonu pochází jen Vial of Phlogiston: padá z bosse Roogug v Razorfen Kraul. Tesák a rohy se shánějí venku.
+1838|Z dungeonu pochází jen Vial of Phlogiston: padá z bosse Roogug v Razorfen Kraul. Ingoty, azurite a iron bars získáš venku sběrem nebo nákupem.
+79360|Tattered Note padá z posledního bosse, kterým je Charlga Razorflank.
+96264=79360
+1051|Vorrel Sengutz stojí v mučírně křídla Graveyard, tam, kde je Interrogator Vishas. Jeho prsten v Monastery není: má ho Nancy Vishas v domě v Alterac Mountains. Potom ho odnes do Tarren Mill, čeká tam Monika Sengutz.
+1113|Hearts of Zeal padají z lidí Scarlet Crusade ve všech křídlech. 20 srdcí obvykle zabere víc než jedno křídlo.
+1048|Čtyři bossové ve třech křídlech: Houndmaster Loksey v Library, Herod v Armory, Scarlet Commander Mograine a High Inquisitor Whitemane v Cathedral. Z Doanovy truhly na konci křídla Library vezmi Scarlet Key, otevře ostatní dvě křídla.
+1053=1048
+1049|Kniha leží v křídle Library hned u vstupu do Athenaeum, na posledním rohu před bossem Arcanist Doan. Nemrtvým postavám se quest nenabízí.
+1050|Kniha leží v křídle Library, v úzkých chodbách Athenaeum. Může být na polici, na židli nebo na zemi, takže pozorně prohlížej okraje.
+1160|Kniha The Beginnings of the Undead Threat leží otevřená na stole v první místnosti vlevo, když vejdeš do Gallery of Treasures v křídle Library.
+1951|Kniha visí z police na krátké stěně v poslední chodbě křídla Library, těsně před bossem Arcanist Doan.
+96800|The Lost Magic of the Runemasters je červená kniha na stole na pravé straně místnosti bosse Arcanist Doan, poslední místnosti křídla Library.
+78676|Sólo úkol v pěti krocích. 1) Ze zamčené truhly ve stájích před Monastery vezmi převlek Scarlet; chce to trochu lockpickingu a stealth nebo odchod z instance převlek zruší. 2) Křídlo Graveyard: okraď nepřítele Scryer o klíč. 3) Křídlo Library, v převleku: v poslední dlouhé chodbě před bossem Arcanist Doan otevři Personal Letterbox ve druhém výklenku vlevo a přečti si dopis. 4) Křídlo Graveyard: posaď se na kamenné lavičky mezi sochami po obou stranách hřbitova; v prvním mauzoleu vpravo se vysune kamenná schránka s klíčem k relikviáři. 5) Křídlo Library: Padlocked Reliquary je v prvním výklenku vlevo v Gallery of Treasures.
+79946|Po přijetí se zeptej Katherine na další podrobnosti o Aeonasovi, jinak mu později nepomůžeš. Aeonas je v poslední místnosti křídla Cathedral, kde spí High Inquisitor Whitemane. Promluv si s ním tam.
+79963|Vyleč Aeonase vlastními kouzly na plné zdraví a pak s ním znovu promluv. Je v poslední místnosti křídla Cathedral.
+3341|Amnennar the Coldbringer je poslední boss, na vrcholu spirály.
+3636=3341
+3523|Belnistrasz stojí uvnitř dungeonu. Tenhle první krok je jen potvrzení: promluv s ním znovu a vrať mu Oathstone.
+3525|Doprovoď Belnistrasze k modle quilboarů a pak ho asi pět minut braň před vlnami nepřátel. Potom klikni na ohniště před modlou a vezmi si odměnu. Může to udělat celá skupina zároveň.
+6521|Ambassador Malcin není uvnitř dungeonu. Stojí u jednoho ze stanů na otevřeném prostranství před portálem.
+6522|Small Scroll padá z posledního bosse Razorfen Kraul, kterým je Charlga Razorflank. Použitím začni quest a odnes ho Varimathrasovi.
+6626|Všechny tři cíle jsou elitní quilboaři a kultisté v trnitém bludišti před portálem. Myriam Moonsinger hlídá z kopce u vchodu.
+93604|Tady potřebuješ krev z Razorfen Downs; Blood of Agamaggan z Razorfen Kraul se nepočítá.

@@ -1,0 +1,35 @@
+## Interface: 16001, 16002
+## Title: Dungeon Quest Codex
+## Notes: Every dungeon and raid quest in WoW Forever: what you have done, what is left, where to pick it up and what to do inside. /dqc
+## Version: 1.0.0
+## SavedVariables: DungeonQuestCodexDB
+## IconTexture: Interface\AddOns\DungeonQuestCodex\Media\Logo64.tga
+## Category: Quests
+## OptionalDeps: TomTom, WowfCZ
+## AddonCompartmentFunc: DungeonQuestCodex_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: DungeonQuestCodex_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: DungeonQuestCodex_OnAddonCompartmentLeave
+## X-License: GPL-3.0
+## X-Credits: Quest data based on QuestieDB and Questie
+
+Core\Init.lua
+Core\Locale.lua
+Locales\enUS.lua
+Locales\csCZ.lua
+Data\Dungeons.lua
+Data\Quests.lua
+Data\Entities.lua
+Data\Notes_enUS.lua
+Data\Notes_csCZ.lua
+Core\Data.lua
+Core\State.lua
+Core\Waypoint.lua
+UI\Style.lua
+UI\Widgets.lua
+UI\DungeonList.lua
+UI\QuestList.lua
+UI\Detail.lua
+UI\MainFrame.lua
+UI\Minimap.lua
+UI\Options.lua
+Core\Commands.lua

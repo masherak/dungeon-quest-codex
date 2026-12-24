@@ -1,0 +1,48 @@
+EYES = "Loren offers this only while the corrupted helm from Onyxia is in your bags. Walk up to him, he calls you over, and finish the whole conversation. Both eyes are in Upper Blackrock Spire: one from Warchief Rend Blackhand on the way up, the other from General Drakkisath at the top. Players report that both drop every time, so one full run is enough. Loren then turns the helm into a tier 1 piece for your class."
+WEIGHT = "Loren offers this only while the corrupted pauldrons from Kathris in Hyjal Summit are in your bags. You need both halves of Stratholme. The Mantle of the Grand Crusader comes from Grand Crusader Dathrohan, who turns into Balnazzar, through the main gate. The Shattered Pauldron of Rivendare comes from Baron Rivendare through the service gate. Both are reported as certain drops, so plan two runs or one long one."
+BLOOD = "Loren offers this only while the corrupted gloves from Ravus in the Barrow Deeps are in your bags. Go to Dire Maul West and shut down the five crystal pylons, which drops the barrier around Immol'thar. Kill him for one vial of blood and bring it back to Mount Hyjal."
+HEART = "Loren offers this only while the corrupted chestguard from the Wild King in Hyjal Summit is in your bags. Both hearts are in The Shaper's Terrace: one from the Direhorn Matriarch, the Stone Heart of the Watcher from Nanaya, the last boss. One full clear covers the quest."
+TRIBUTE = "Loren offers this only while the corrupted leggings from the Cache of the Wardens in the Barrow Deeps are in your bags. The crown jewels lie in the Gordok Tribute chest in Dire Maul North, which appears when King Gordok dies. The more of his guards you leave alive, the better the chest, so do a tribute run if your group can. Nobody has confirmed yet whether a weaker chest can hold the jewels."
+FROST = "Loren offers this only while the corrupted boots from Tracker Stillwind in Hyjal Summit are in your bags. In Scholomance kill Ras Frostwhisper for the Everfrost Sample and Darkmaster Gandling for his signet ring. If you are also on The Lich, Ras Frostwhisper, do not turn Ras human with the keepsake in the same run: one player reported that he then dropped no sample."
+PLATEMAIL = "Blacksmiths only. Each volume comes in two halves, a top and a bottom, that drop from high level dungeon monsters. Right-click one half to bind them into a book, and the book starts this quest. Give it to Lorekeeper Lydros in the library of Dire Maul. He tears out one page for you, and that page is the plan for a piece of Enchanted Thorium armor."
+SCHOLOKEY = "The last step of the key chain, you get the Skeleton Key on the spot. The steps before it: 15 Skeletal Fragments from the skeletons in Andorhal, a mold from Krinkle Goodsteel in Gadgetzan, forging the key at Fire Plume Ridge in Un'Goro Crater, and Araj's Scarab from Araj the Summoner in the middle of Andorhal. Take a group for Araj. One key opens the door for the whole party."
+
+DUNGEONS = {
+    "BD": "A ten-player raid below Mount Hyjal without any attunement. There are three ways in: the hills in the east of Mount Hyjal, the Ruins of Kel'Theril in Winterspring, where Chillhowl is the first boss, and a portal behind Varrox Bleakhoof, the last boss of Blackmaw Hold. The first five bosses are open to everyone. The others wait behind a sealed door that needs the Brooch of the Wardens, see Secret of the Barrow Deeps. Umbrinoth is a hidden last boss: cast a resurrection on Sonya Darkhallow after you defeat her.",
+    "HS": "A twenty-player raid at the top of Mount Hyjal without any attunement. Bandalar guards the way in. Behind him three wings open and you can clear them in any order: the Verdant Labyrinth to the east, the Undergrove to the north and the Southern Peaks to the south. When all nine wing bosses are dead, the way down into the Rootspire opens, with the Council of Thorns, Nythus the Dreambound and the Wild King.",
+}
+
+QUESTS = {
+    1442: "Paladins only. Take it before you leave Auberdine, it is a long way back. The Corrupted Kor Gem drops from the naga in Blackfathom Deeps and the ones just outside, not from the satyrs. You need the purified gem for The Test of Righteousness.",
+    5305: "Blacksmiths only. Finishing it makes you a Master Hammersmith and closes the axe and sword paths for good. On the main gate side of Stratholme look for a parchment called Blacksmithing Plans in the Scarlet Bastion, before Cannon Master Willey. Clicking it summons the Crimson Hammersmith next to you, so clear the room and gather the group first.",
+    5306: "Blacksmiths only. Finishing it makes you a Master Axesmith and closes the hammer and sword paths for good. Shadow Hunter Vosh'gajin is the troll boss in Lower Blackrock Spire. She hexes players, so keep a dispel ready. Loot her snakestone and take it to Kilram in Everlook.",
+    5307: "Blacksmiths only. Finishing it makes you a Master Swordsmith and closes the hammer and axe paths for good. Enter Stratholme through the service gate and go to the first ziggurat, where Baroness Anastari waits. The Blacksmithing Plans lie on the ground to the right of its stairs. Clicking them summons the Black Guard Swordsmith; kill him for the insignia.",
+    5505: SCHOLOKEY,
+    5511: SCHOLOKEY,
+    7649: PLATEMAIL,
+    7650: PLATEMAIL,
+    7651: PLATEMAIL,
+    8258: "Horde shamans only. Take the Divination Scryer to Rattlegore's room in the basement of Scholomance, clear the room and gather in a corner. Placing the scryer starts four waves of ghosts with little time to rest between them, and each wave ends with a named Aspect. After the last one Death Knight Darkreaver appears. Save potions for him and loot his head.",
+    84377: "Kill Warchief Rend Blackhand in Upper Blackrock Spire, loot his head and use it to start the quest. Then take it to Master Mathias Shaw in Stormwind.",
+    97883: "Carry the head from Shaw to Major Mattingly at the gates of Stormwind. Handing it in gives the whole city the Might of Stormwind buff, so tell your guild before you do it.",
+    97182: "Horde paladins only, part of the charger chain. Get the Manna-Enriched Horse Feed first: Nathanos Blightcaller in the Eastern Plaguelands wants 20 Enriched Manna Biscuits from the Argent Dawn quartermaster and 50 gold. In Dire Maul West kill Tendris Warpwood. The Ancient Equine Spirit then walks around the courtyard; talk to it with the feed in your bags.",
+    97183: "Take the blessed barding back to Danitha Morr at Bandarion Keep in Tirisfal Glades. Bring a Pristine Black Diamond and an Azerothian Diamond as well, the next step asks for them.",
+    98969: EYES, 98970: EYES, 98974: EYES,
+    98979: WEIGHT, 98981: WEIGHT, 99004: WEIGHT,
+    99008: BLOOD, 99010: BLOOD, 99015: BLOOD,
+    99019: HEART, 99020: HEART, 99025: HEART,
+    99027: TRIBUTE, 99030: TRIBUTE, 99033: TRIBUTE,
+    99036: FROST, 99039: FROST, 99042: FROST,
+    96265: "Each of the first five bosses drops one corrupted shard. Combine all five into the Corrupted Gemstone, which starts this quest. You can trade the shards inside the raid but not the finished gem, so let a player combine them who is already Honored with The Watchers. The next step needs that reputation.",
+    96266: "Thera asks for this only when you are Honored with The Watchers. Bring 2 Arcanite Bars, a Greater Eternal Essence and the Intricate Filigree. The quartermaster next to her sells the filigree for 200 gold or more.",
+    97252: "Thera hands you the Brooch of the Wardens. It opens the sealed door in the Barrow Deeps, behind which Del'lynar Songwood, Ravus and Darlissa and Sonya Darkhallow wait. One brooch in the raid is enough.",
+    97267: "The statuette is a random drop from the monsters in the Barrow Deeps. Use it to start the quest and hand it to Thera Duskwhisper, next to the quartermaster in Winterspring. It gives 1,500 reputation with The Watchers, but only once per character.",
+    97269: "Sonya's Darkened Glaive drops from Sonya Darkhallow behind the brooch door in the Barrow Deeps, though not every time. Equip it and first talk to Maerion Thaelemaches on Mount Hyjal at 63.3, 25.8. He sends you to Lorekeeper Lydros in the library of Dire Maul. Keep the glaive equipped while you talk to him.",
+    96769: "Lydros wants nothing more to do with the blade. Go back to Maerion Thaelemaches on Mount Hyjal.",
+    97272: "Talk to Maerion again and let him finish. He sends you back to the Barrow Deeps for the demon behind the corruption.",
+    97273: "Keep the glaive equipped for the whole fight. Defeat Sonya Darkhallow, target her body and cast any resurrection spell on her. After a short talk she opens the way to Umbrinoth, the hidden last boss. Kill his minions with the glaive to charge it and only then finish him. The reward is Quel'Shalla, the Perfect Darkness.",
+    93314: "Jereman stands inside the raid, at the bottom of the spiral ramp that leads to the Council of Thorns. An area counts as explored when its last boss falls: Sylvestris Dusksong in the Verdant Labyrinth, Kathris the Haunted in the Undergrove and Tracker Stillwind in the Southern Peaks. Walking through a wing that is already cleared is not enough.",
+    99600: "The way down opens once all three wings are cleared. The Rootspire counts as explored when Nythus the Dreambound is defeated.",
+    99602: "Kill Valdrus Blackthorne, the Wild King and the last boss of the raid. Jereman takes the quest back inside, so talk to her before you leave.",
+    96494: "You do not have to enter the raid. Ride to the far eastern edge of the summit, about 84, 34 on the map, and the objective completes as you get close to the portal.",
+}
