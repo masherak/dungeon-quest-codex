@@ -1,5 +1,7 @@
 **Every dungeon and raid quest of WoW Forever in one window.** Open it before a run and you know what to pick up, what you already have, what is ready to turn in and what to do once you are inside.
 
+![The window of Dungeon Quest Codex with the quests of Blackrock Depths](https://raw.githubusercontent.com/masherak/dungeon-quest-codex/main/docs/images/overview.jpg)
+
 Type **/{SLASH}** or click the minimap button.
 
 ## What you get

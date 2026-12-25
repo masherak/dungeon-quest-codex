@@ -1,0 +1,19 @@
+package-as: DungeonQuestCodex
+
+manual-changelog:
+  filename: dist/changelog.md
+  markup-type: markdown
+
+move-folders:
+  DungeonQuestCodex/DungeonQuestCodex: DungeonQuestCodex
+
+ignore:
+  - branding
+  - curseforge
+  - dev
+  - docs
+  - scripts
+  - tests
+  - CHANGELOG.md
+  - LICENSE
+  - README.md

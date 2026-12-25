@@ -1,3 +1,4 @@
+import argparse
 import json
 import os
 import re
@@ -59,11 +60,14 @@ def changes(version):
     return "## %s\n%s\n" % (version, found.group(1).rstrip())
 
 
-def pack(archive):
+def check_files():
     listed = [line.strip().replace("\\", "/") for line in read(ADDON, FOLDER + ".toc").splitlines() if line.strip() and not line.startswith("#")]
     missing = [name for name in listed if not os.path.exists(os.path.join(ADDON, name))]
     if missing:
         sys.exit("the toc lists missing files: %s" % missing)
+
+
+def pack(archive):
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as bundle:
         for root, dirs, files in os.walk(ADDON):
             dirs.sort()
@@ -76,23 +80,41 @@ def pack(archive):
         return len(bundle.namelist())
 
 
-def main():
-    target = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "dist")
-    version, values = toc_field("Version"), facts()
+def listing(version):
     summary = read(LISTING, "summary.txt").strip()
     if len(summary) > SUMMARY_LIMIT:
         sys.exit("the summary is longer than %d characters" % SUMMARY_LIMIT)
-    texts = {
+    return {
         "summary.txt": summary + "\n",
-        "description.md": fill(read(LISTING, "description.md"), values),
+        "description.md": fill(read(LISTING, "description.md"), facts()),
         "changelog.md": changes(version),
     }
-    subprocess.run([os.path.join(ROOT, "tests", "run_all.sh")], check=True)
-    os.makedirs(target, exist_ok=True)
+
+
+def arguments():
+    parser = argparse.ArgumentParser(description="Test the addon and write the release package and the CurseForge texts.")
+    parser.add_argument("target", nargs="?", default=os.path.join(ROOT, "dist"), help="folder for the result")
+    parser.add_argument("--tag", help="only check that this release tag fits the version and write the texts")
+    return parser.parse_args()
+
+
+def main():
+    options = arguments()
+    version = toc_field("Version")
+    if options.tag and options.tag != "release/" + version:
+        sys.exit("the tag %s does not fit version %s in the toc" % (options.tag, version))
+    texts = listing(version)
+    check_files()
+    if not options.tag:
+        subprocess.run([os.path.join(ROOT, "tests", "run_all.sh")], check=True)
+    os.makedirs(options.target, exist_ok=True)
     for name, text in texts.items():
-        with open(os.path.join(target, name), "w", encoding="utf-8") as handle:
+        with open(os.path.join(options.target, name), "w", encoding="utf-8") as handle:
             handle.write(text)
-    archive = os.path.join(target, "%s-%s.zip" % (FOLDER, version))
+    if options.tag:
+        print("version %s is ready to be packaged" % version)
+        return
+    archive = os.path.join(options.target, "%s-%s.zip" % (FOLDER, version))
     print("%s: %d files" % (archive, pack(archive)))
 
 

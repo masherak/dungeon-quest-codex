@@ -81,6 +81,14 @@ tests/run_all.sh
 python3 scripts/release.py
 ```
 
+A tag publishes the version:
+
+1. Raise `## Version` in `DungeonQuestCodex/DungeonQuestCodex.toc` and describe the version in `CHANGELOG.md`. The supported game versions come from `## Interface`.
+2. Run `python3 scripts/release.py`, then commit and push.
+3. Put the tag `release/<version>` on that commit and push it.
+
+The workflow `ADDON_RELEASE` checks that the tag fits the version, builds the package with the [BigWigs packager](https://github.com/BigWigsMods/packager), compares it with the folder `DungeonQuestCodex` and uploads it to CurseForge and to the releases on GitHub. CurseForge needs the repository secret `CF_API_TOKEN` with a token from the [CurseForge settings](https://authors.curseforge.com/#/settings/api-tokens). Without it the version goes only to GitHub.
+
 `scripts/make_logo.py` and `scripts/make_gallery.py` draw the pictures and need Pillow.
 
 ## Credits and licence

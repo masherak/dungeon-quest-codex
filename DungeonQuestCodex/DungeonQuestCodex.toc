@@ -9,6 +9,7 @@
 ## AddonCompartmentFunc: DungeonQuestCodex_OnAddonCompartmentClick
 ## AddonCompartmentFuncOnEnter: DungeonQuestCodex_OnAddonCompartmentEnter
 ## AddonCompartmentFuncOnLeave: DungeonQuestCodex_OnAddonCompartmentLeave
+## X-Curse-Project-ID: 1901934
 ## X-License: GPL-3.0
 ## X-Credits: Quest data based on QuestieDB and Questie
 

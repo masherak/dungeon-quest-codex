@@ -1,0 +1,50 @@
+name: ADDON_RELEASE
+
+on:
+  push:
+    tags: "release/*"
+
+env:
+  ADDON_FOLDER: 'DungeonQuestCodex'
+
+permissions:
+  contents: write
+
+jobs:
+  package-and-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Check version and prepare changelog
+        run: |
+          python3 scripts/release.py --tag "$GITHUB_REF_NAME"
+          echo "VERSION=${GITHUB_REF_NAME#release/}" >> "$GITHUB_ENV"
+
+      - name: Check CurseForge token
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ]; then
+            echo "::warning::The secret CF_API_TOKEN is missing, so this version goes only to GitHub Releases."
+          fi
+
+      - name: Build package without upload (BigWigs packager 2.7.0)
+        uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812
+        with:
+          args: -d -u
+
+      - name: Compare package with the addon folder
+        run: diff -r "$ADDON_FOLDER" ".release/$ADDON_FOLDER"
+
+      - name: Package and upload (BigWigs packager 2.7.0)
+        uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812
+        with:
+          args: -u -n "{package-name}-${{ env.VERSION }}:${{ env.VERSION }}"
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GH_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
