@@ -4,6 +4,8 @@
 
 Every dungeon and raid quest of **WoW Forever** in one window: what you have done, what is left, the whole quest chain step by step, where to pick it up and what to do inside.
 
+**[Download on CurseForge](https://www.curseforge.com/wow/addons/dungeon-quest-codex-dungeon-raid-quests-guide)**
+
 ![The window with the quests of Blackrock Depths](docs/images/overview.jpg)
 
 - 484 quests for 35 dungeons and dungeon wings and 3 raids, each with your own progress
@@ -19,7 +21,11 @@ Every dungeon and raid quest of **WoW Forever** in one window: what you have don
 
 ## Install
 
-Copy the folder `DungeonQuestCodex` into `World of Warcraft/_forever_/Interface/AddOns` and restart the game. Open the window with `/dqc` or with the minimap button.
+The easiest way is the CurseForge app: install [Dungeon Quest Codex](https://www.curseforge.com/wow/addons/dungeon-quest-codex-dungeon-raid-quests-guide) there and the app also keeps it up to date.
+
+To install it by hand, download the package from CurseForge or from the [releases](https://github.com/masherak/dungeon-quest-codex/releases), unpack the folder `DungeonQuestCodex` into `World of Warcraft/_forever_/Interface/AddOns` and restart the game.
+
+Open the window with `/dqc` or with the minimap button.
 
 | Command | What it does |
 | --- | --- |
