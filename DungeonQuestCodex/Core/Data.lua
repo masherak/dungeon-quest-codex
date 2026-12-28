@@ -195,6 +195,17 @@ function ns:Item(id)
     return name, entry[2], entry[3] or 0, entry[4] == 1
 end
 
+function ns:Reputation(need)
+    local name = D.Faction[need[1]]
+    if ns.useClientNames and C_Reputation and C_Reputation.GetFactionDataByID then
+        local ok, data = pcall(C_Reputation.GetFactionDataByID, need[1])
+        if ok and type(data) == "table" and data.name and data.name ~= "" then
+            name = data.name
+        end
+    end
+    return L["STANDING_" .. need[2]], name or L.UNKNOWN
+end
+
 function ns:Entity(kind, id)
     if kind == 1 then
         return ns:NPC(id)

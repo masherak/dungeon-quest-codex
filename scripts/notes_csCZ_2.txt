@@ -14,6 +14,7 @@
 95250|Captain Truman stojí uvnitř dungeonu, hned za vchodem vlevo. The Baron je druhý boss, nafouklá abominace s hákem, kterou hlídají kostliví vojáci a mágové. Jeho hlavu odevzdej Trumanovi cestou ven.
 97288|Abominable Head padá z bosse The Baron, té velké abominace. Použitím začni quest; dá se sdílet se skupinou. Potom ji odnes do Undercity, bere si ji Master Apothecary Faranell.
 97289|Polož hlavu vedle připraveného těla v místnosti hned vedle NPC Master Apothecary Faranell.
+97290|Nabídne se přímo u těla, jakmile je hlava na místě. Faranell stojí ve vedlejší místnosti.
 97291|Tři pochůzky v Undercity. Toxic Skullcap má Tawny Grisette, která obchází horní okruh Trade Quarter, v úrovni flight mastera. Blisterweed utrhni z květináče za trenéry herbalismu (54.1, 49.4). Essence of Agony prodává Ezekiel Graves ve vnějším okruhu Rogues' Quarter (75.7, 51.5).
 97292|Jdi nahoru k zábradlí u masité trubky nad abominací (asi 45, 63 v Undercity) a použij tam Hissing Serum, aby na tělo steklo shora.
 95646|Highland Horror je nepovinný boss severně od Lost Dig Site, části dungeonu s klanem Dragonmaw. Oil Slimes kolem něj se dají nejdřív odtáhnout po jednom.
@@ -57,6 +58,7 @@
 94983|Twilight Bangles padají z kultistů Twilight's Hammer uvnitř: grunts, outriders, peons a warlocks. Hodně jich stojí mimo přímou cestu, takže čisti i postranní skupinky.
 96771|Zalfan Moonshadow je elfí warlock na cestě vzhůru k bossovi Nar'gurk, těsně pod vrcholem: z cesty tam odbočuje pěšina a po ní chodí. Quest se nedá sdílet; zadává ho Ranath Nightstride v hostinci v Dalaranu.
 95262|Odpověď je až na konci: když zemře Zarla Ober, která se mění v draka Blazeroar, objeví se na zemi vedle ní Perfumed Note. Přečtením quest dokončíš a dostaneš Somber News.
+95264|Poslední krok série Aliance, u kterého si vybereš odměnu. Master Mathias Shaw je v budově SI:7 ve stormwindské čtvrti Old Town.
 95309|Commander Folkar stojí v řetězech za třetím bossem, kterým je Katerina the Cleaner. Zabij ji a promluv s ním.
 95454|Folkar ho zadá, až bude Katerina the Cleaner mrtvá. Zabij bosse Zarla Ober, která se mění v draka Blazeroar, a pak si přečti Perfumed Note, která se objeví na zemi vedle ní.
 96369|Přijmi ho z Perfumed Note vedle posledního bosse a vrať se do místnosti, kde byla Katerina. Čeká tam Commander Folkar.
@@ -65,15 +67,15 @@
 96334|Šátky padají z lidských stráží Defias, většina jich je v levé chodbě cestou k bossovi Overseer Wrex. Každý šátek dostane jen jeden hráč, takže plná skupina může potřebovat víc průchodů. Quest končí v Orgrimmaru, čeká tam Eitrigg.
 96335|Mason Connery sedí v cele v komnatě, kde je poslední boss Zarla Ober. Vezmi si jeho quest dřív, než někdo zabije bosse The Questioner, jinak se nenabídne. The Questioner je za zamčenými dveřmi poblíž vchodu, které otevře svazek klíčů z bosse Overseer Wrex. Klíč mu přines; až bude volný, přesune se ke vchodu do dungeonu, takže kdo ho nestihl, odevzdá quest tam.
 96337|Jdi do hostince v Moonbrook ve Westfallu (43.4, 67.9), nahoru do prostřední místnosti. Nejdřív klikni na uvolněné prkno v rohu, potom na truhlu.
-96376|Odevzdej Document Box z truhly v Moonbrook, kterou tam má Mason Connery. Místo toho ji můžeš taky prodat obchodníkovi za 25 zlatých.
+96376|Odevzdej Document Box z truhly v Moonbrook, kterou tam má Mason Connery. Dostaneš za ni Fractured Insignia; ze šesti kusů vznikne tajná hračka, převlek agenta z Alcazu. Každá postava získá jen jednu, ale dají se vyměnit i prodat v aukci. Obchodník dá za krabici 25 zlatých, tak ji omylem neprodej.
 96377=96376
 96379=96376
 96772|Zarla's Journal padá z poslední bossky Zarla Ober, která se při nízkém zdraví mění v draka Blazeroar.
 92065|Varrox Bleakhoof je poslední boss. Jižně od bosse Blackmaw Behemoth je třpytivá díra, kterou seskočíš do jezírka přímo před ním. Série k tomuhle questu vyžaduje u Timbermaw aspoň reputaci Neutral.
-92066|Totem of Ursol stojí v komnatě bosse Elder Shaman Bloodmane, na straně naproti němu. Totem of Ursoc je těsně před arénou bosse Blackmaw Behemoth a hlídá ho ještě jedna skupinka. Vezmi oba, než seskočíš k poslednímu bossovi.
+92066|Totem of Ursol stojí v komnatě bosse Elder Shaman Bloodmane, na straně naproti němu. Totem of Ursoc je těsně před arénou bosse Blackmaw Behemoth a hlídá ho ještě jedna skupinka. Vezmi oba, než seskočíš k poslednímu bossovi. Lorekeeper Nok s tebou mluví, až když máš u Timbermaw aspoň reputaci Neutral.
 92067|Flesh-Eating Lasher sedí u jezírka mezi komnatami bossů Elder Shaman Bloodmane a Blackmaw Behemoth. Krm ho Fel-Tainted Flesh, které padá z nepřátel po celém dungeonu. Dá se opakovat: za každé odevzdání dostaneš lusk s bylinami a malou šancí na peta.
 92069|Withermaw je velký medvěd ve Festering Grotto, jeskyni vlevo kousek za začátkem. Bonesnout the Unbroken je obří kanec, který chodí soutěskou pod velkým mostem; nejdřív zabij Legashi Ritualists kolem něj, každý z nich ho chrání štítem.
-92070|Feathered Charm Necklace padá náhodně ze satyrů, impů a furbolgů v dungeonu. Použitím začni quest; majitel je v Ursolanu v Azshaře.
+92070|Feathered Charm Necklace padá náhodně ze satyrů, impů a furbolgů v dungeonu. Padá jen hráčům, kteří mají u Timbermaw aspoň reputaci Neutral, a dostane ho jeden z nich. Použitím začni quest; majitel je v Ursolanu v Azshaře.
 92343|Nordrassil Root Caps rostou na stěnách velké jeskyně samotné pevnosti, v části za visutým mostem, kam se dostaneš po prvních třech bossech. Na otevřeném prostranství na začátku nejsou. Potřebuješ deset.
 92344=92343
 96246|Váček může padnout z kteréhokoli nepřítele v dungeonu a dá se ve skupině předat. Po prvním odevzdání se quest dá opakovat za reputaci u Timbermaw.

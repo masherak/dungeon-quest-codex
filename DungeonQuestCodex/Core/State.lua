@@ -46,6 +46,17 @@ local function hasSkill(skill)
     return not ok or known
 end
 
+local function hasReputation(need)
+    if not C_Reputation or not C_Reputation.GetFactionDataByID then
+        return true
+    end
+    local ok, reached = pcall(function()
+        local data = C_Reputation.GetFactionDataByID(need[1])
+        return data ~= nil and (data.currentStanding or 0) >= need[2]
+    end)
+    return not ok or reached
+end
+
 local statusCache = {}
 local summaryCache = {}
 local partCache = {}
@@ -210,6 +221,9 @@ local function computeStatus(id)
     end
     if q.r and ns.player.level < q.r then
         return STATUS.LEVEL, q.r
+    end
+    if q.rp and not hasReputation(q.rp) then
+        return STATUS.LOCKED, "reputation", q.rp
     end
     if q.hi and not hasItem(q.hi) then
         return STATUS.LOCKED, "item", q.hi
@@ -612,6 +626,7 @@ end
 
 ns:On("BAG_UPDATE_DELAYED", refreshOpenWindow)
 ns:On("SKILL_LINES_CHANGED", refreshOpenWindow)
+ns:On("UPDATE_FACTION", refreshOpenWindow)
 
 ns:On("PLAYER_LEVEL_UP", function(level)
     ns.player.level = tonumber(level) or (UnitLevel and UnitLevel("player")) or ns.player.level

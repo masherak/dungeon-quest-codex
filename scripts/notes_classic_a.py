@@ -48,7 +48,8 @@ QUESTS = {
     1014: "Archmage Arugal is the last boss at the top of the keep. He teleports around his chamber and turns one player into a worgen under his control.",
     1098: "Deathstalker Adamant sits in a cell next to the first boss, Rethilgore; talking to him also opens the courtyard door. Deathstalker Vincent lies on the ground in the courtyard just behind that door. Talk to Vincent to finish.",
     1740: "The Large Soran'ruk Fragment drops from Shadowfang Darksouls, the shadowy spirits in the upper halls of Shadowfang Keep. The three small fragments drop from Twilight Acolytes in the Twilight's Hammer part of Blackfathom Deeps.",
-    78261: "A solo job: enter Shadowfang Keep alone and stay in stealth. Two extra elites carry the halves of the key: pickpocket Gemela in the dining room of Baron Silverlaine, and Gefell further on, to the right at the top of the stairs. Join the halves into the Twin Key and open the chest in the stables of the courtyard. Opening it breaks stealth, so keep away from the guards.",
+    78261: "A solo job: enter Shadowfang Keep alone and stay in stealth. Visit Veenix in the Stonetalon Mountains (58.2, 51.7) first: his small quest Goblin Lockpicks gives you a Breaching Charge, which opens the door to the courtyard of the keep. Inside, two extra elites carry the halves of the key: pickpocket Gemela in the dining room of Baron Silverlaine, and Gefell further on, to the right at the top of the stairs. Join the halves into the Twin Key and open the chest in the stables of the courtyard. Opening it breaks stealth, so keep away from the guards, and leave a free slot in your bags.",
+    78270: "Part of The Horn of Xelthos. Pickpocket a Venture Co. Work Order from the Venture Co. goblins around Veenix; players report that corpses hold only a shredded one. The reward is a Breaching Charge, which opens the door to the courtyard of Shadowfang Keep.",
     971: "The manuscript is in a Pitted Iron Chest under water. When you enter the Pool of Ask'ar, the cavern where Ghamoo-ra walks, turn right at once: the chest sits at the bottom of the alcove at the north end, guarded by a couple of naga.",
     1198: "Argent Guard Thaelrid lies wounded inside the dungeon, in the Twilight's Hammer part after Gelihast. Talking to him finishes this quest and offers Blackfathom Villainy.",
     1199: "Twilight Pendants drop from every Twilight's Hammer cultist in the second half of the dungeon, after Gelihast. Ten pendants take most of that section.",
@@ -110,6 +111,6 @@ QUESTS = {
     6521: "Ambassador Malcin is not inside the dungeon. He stands at one of the tents in the open area before the portal.",
     6522: "The Small Scroll drops from Charlga Razorflank, the last boss of Razorfen Kraul. Use it to start the quest and take it to Varimathras.",
     6626: "All three targets are the elite quilboar and cultists in the thorn maze outside the portal. Myriam Moonsinger watches from the hill near the entrance.",
-    93604: "This needs the blood from Razorfen Downs; the Blood of Agamaggan in Razorfen Kraul does not count.",
+    93604: "You do not have to enter the dungeon: Blizzard moved this quest to the elite area outside Razorfen Downs, so look for the Virulent Blood of Agamaggan there. The Blood of Agamaggan in Razorfen Kraul does not count.",
     2952: "Grime-Encrusted Objects drop from most mobs in Gnomeregan. Put one into the Sparklematic 5200 in the Clean Room together with 3 silver.",
 }

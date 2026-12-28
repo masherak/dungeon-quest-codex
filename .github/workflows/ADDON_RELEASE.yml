@@ -30,7 +30,8 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
           if [ -z "$CF_API_TOKEN" ]; then
-            echo "::warning::The secret CF_API_TOKEN is missing, so this version goes only to GitHub Releases."
+            echo "::error::The secret CF_API_TOKEN is missing, so this version would not reach CurseForge. Add the secret and run this workflow again."
+            exit 1
           fi
 
       - name: Build package without upload (BigWigs packager 2.7.0)

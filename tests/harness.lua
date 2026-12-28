@@ -1022,6 +1022,10 @@ define("C_SkillInfo.GetSkillLineInfoByID", function(id)
     return rank and { skillID = id, rank = rank, maxRank = 300 } or nil
 end)
 define("C_Item.GetItemCount", function(id, bank) return state.items and state.items[id] or 0 end)
+define("C_Reputation.GetFactionDataByID", function(id)
+    local standing = state.reputation and state.reputation[id]
+    return standing and { factionID = id, name = "Faction" .. id, currentStanding = standing } or nil
+end)
 rawset(_G, "DEFAULT_CHAT_FRAME", { AddMessage = function(_, text)
     if type(text) ~= "string" then
         problem("AddMessage non-string")
@@ -1677,7 +1681,7 @@ guarded("overview groups", function()
                 return count
             end
             local turnin, active, pickup, inside = size("turnin"), size("active"), size("pickup"), size("inside")
-            local waiting = size("locked") + size("item") + size("level")
+            local waiting = size("locked") + size("item") + size("reputation") + size("level")
             size("repeatable")
             checked = checked + 1
             if s.turnin ~= turnin or s.active ~= active or s.available ~= pickup + inside or s.locked ~= waiting then
@@ -2071,7 +2075,7 @@ do
     end
     local unused = {}
     for key in pairs(strings) do
-        if not usedAnywhere[key] and not key:find("^SKILL_") then
+        if not usedAnywhere[key] and not key:find("^SKILL_") and not key:find("^STANDING_") then
             unused[#unused + 1] = key
         end
     end
@@ -2225,6 +2229,24 @@ do
         want(5305, S.UNAVAILABLE, "skill", "blacksmithing too low")
         state.skills[164] = 300
         want(5305, S.AVAILABLE, nil, "blacksmithing learned")
+        want(92066, S.LOCKED, "reputation", "faction not met yet")
+        state.reputation = { [576] = -3500 }
+        want(92066, S.LOCKED, "reputation", "below Neutral")
+        for _, id in ipairs({ 92066, 92070 }) do
+            ns:Open("BMH", id)
+        end
+        ns:SelectQuest(nil)
+        if not ns:OverviewGroups(ns.dungeonByKey["BMH"]).reputation then
+            problem("requirement test: the overview has no group for missing reputation")
+        end
+        state.reputation[576] = 0
+        want(92066, S.AVAILABLE, nil, "Neutral reached")
+        state.completed[96265] = true
+        state.reputation[2819] = 8999
+        want(96266, S.LOCKED, "reputation", "just below Honored")
+        state.reputation[2819] = 9000
+        want(96266, S.AVAILABLE, nil, "Honored reached")
+        state.completed[96265] = nil
         state.level = 40
         ns:UpdatePlayer()
         want(98969, S.LEVEL, 60, "token but low level")
@@ -2237,7 +2259,7 @@ do
                 ns:SelectQuest(id)
             end
         end
-        print("item and profession requirement tests finished")
+        print("item, profession and reputation requirement tests finished")
     end)
     if not ok then
         problem("requirement test error: " .. tostring(err))

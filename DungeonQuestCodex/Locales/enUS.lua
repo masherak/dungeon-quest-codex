@@ -32,11 +32,18 @@ ns:RegisterLocale("enUS", "English", {
     STATUS_LEVEL = "Requires level %d",
     STATUS_LOCKED = "Requires: %s",
     STATUS_NEEDS_ITEM = "Needs: %s",
+    STATUS_NEEDS_REPUTATION = "Needs: %s with %s",
     STATUS_UNAVAILABLE = "Not available",
 
     ROW_TURNIN = "Turn in: %s",
     ROW_AVAILABLE = "Available: %s",
     ROW_ITEM_START = "starts from the item %s",
+
+    STANDING_0 = "Neutral",
+    STANDING_3000 = "Friendly",
+    STANDING_9000 = "Honored",
+    STANDING_21000 = "Revered",
+    STANDING_42000 = "Exalted",
 
     ONLY_ALLIANCE = "Alliance only",
     ONLY_HORDE = "Horde only",
@@ -95,6 +102,8 @@ ns:RegisterLocale("enUS", "English", {
     BOX_LOCKED = "First complete: %s. See the chain below.",
     BOX_ITEM_TITLE = "Item needed first",
     BOX_ITEM = "You are offered this quest only while you carry %s.",
+    BOX_REPUTATION_TITLE = "Reputation needed first",
+    BOX_REPUTATION = "You are offered this quest only when you are at least %s with %s.",
     BOX_SKIPPED = "%s is already taken or done, so this step is no longer offered.",
 
     SEC_PICKUP = "Where to pick it up",
@@ -112,6 +121,7 @@ ns:RegisterLocale("enUS", "English", {
     SEC_OV_INSIDE = "Pick up inside  (%d)",
     SEC_OV_LOCKED = "Needs an earlier quest first  (%d)",
     SEC_OV_ITEM = "Needs an item first  (%d)",
+    SEC_OV_REPUTATION = "Needs reputation first  (%d)",
     SEC_OV_LEVEL = "Level too low  (%d)",
     SEC_OV_REPEAT = "Repeatable  (%d)",
 

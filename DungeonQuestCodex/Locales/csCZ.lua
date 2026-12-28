@@ -32,11 +32,18 @@ ns:RegisterLocale("csCZ", "Czech", {
     STATUS_LEVEL = "Od úrovně %d",
     STATUS_LOCKED = "Nejdřív: %s",
     STATUS_NEEDS_ITEM = "Potřebuješ: %s",
+    STATUS_NEEDS_REPUTATION = "Potřebuješ: %s u %s",
     STATUS_UNAVAILABLE = "Nedostupný",
 
     ROW_TURNIN = "Odevzdat: %s",
     ROW_AVAILABLE = "Vyzvednout: %s",
     ROW_ITEM_START = "začíná předmětem %s",
+
+    STANDING_0 = "Neutral",
+    STANDING_3000 = "Friendly",
+    STANDING_9000 = "Honored",
+    STANDING_21000 = "Revered",
+    STANDING_42000 = "Exalted",
 
     ONLY_ALLIANCE = "Jen pro Alianci",
     ONLY_HORDE = "Jen pro Hordu",
@@ -95,6 +102,8 @@ ns:RegisterLocale("csCZ", "Czech", {
     BOX_LOCKED = "Nejdřív dokonči %s. Celý řetězec je níž.",
     BOX_ITEM_TITLE = "Nejdřív potřebuješ předmět",
     BOX_ITEM = "Quest se nabízí, jen když máš u sebe %s.",
+    BOX_REPUTATION_TITLE = "Nejdřív potřebuješ reputaci",
+    BOX_REPUTATION = "Quest se nabídne, až budeš mít aspoň %s u %s.",
     BOX_SKIPPED = "%s už máš přijatý nebo hotový, takže se tenhle krok nenabízí.",
 
     SEC_PICKUP = "Kde quest vzít",
@@ -112,6 +121,7 @@ ns:RegisterLocale("csCZ", "Czech", {
     SEC_OV_INSIDE = "Vyzvedni až uvnitř  (%d)",
     SEC_OV_LOCKED = "Nejdřív předchozí quest  (%d)",
     SEC_OV_ITEM = "Nejdřív předmět  (%d)",
+    SEC_OV_REPUTATION = "Nejdřív reputace  (%d)",
     SEC_OV_LEVEL = "Nízká úroveň  (%d)",
     SEC_OV_REPEAT = "Opakovatelné  (%d)",
 

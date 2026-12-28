@@ -377,13 +377,14 @@ for key, qs in selection.items():
 
 def relations(qid, faction=None):
     q = db.quest(qid, faction)
+    parent = q.get("parentQuest") or q.get("availableStartingWith")
     return {
         "p": id_list(q.get("preQuestSingle")),
         "pa": id_list(q.get("preQuestGroup")),
         "nx": q.get("nextQuestInChain") if isinstance(q.get("nextQuestInChain"), int) and q.get("nextQuestInChain") > 0 else None,
         "bc": id_list(q.get("breadcrumbs")),
         "bf": q.get("breadcrumbForQuestId") if isinstance(q.get("breadcrumbForQuestId"), int) else None,
-        "pq": q.get("parentQuest") if isinstance(q.get("parentQuest"), int) and q.get("parentQuest") > 0 else None,
+        "pq": parent if isinstance(parent, int) and parent > 0 else None,
         "ex": id_list(q.get("exclusiveTo")),
     }
 
@@ -427,6 +428,7 @@ print("selected quests:", len(selected), "closure:", len(closure))
 npc_used = set()
 obj_used = set()
 item_used = set()
+faction_used = set()
 
 
 def use_entity(kind, eid):
@@ -472,6 +474,10 @@ def quest_record(qid, full):
     if qid in G.NEEDS_ITEM:
         parts.append("hi=%d" % G.NEEDS_ITEM[qid])
         use_entity(3, G.NEEDS_ITEM[qid])
+    standing = q.get("requiredMinRep")
+    if isinstance(standing, list) and len(standing) == 2:
+        parts.append("rp=%s" % lua_list(standing))
+        faction_used.add(standing[0])
     cmask = q.get("requiredClasses") or 0
     if cmask and cmask != 1503:
         parts.append("c=%d" % cmask)
@@ -524,6 +530,8 @@ def quest_record(qid, full):
                 use_entity(kind, eid)
         if ob2:
             parts.append("o=%s" % lua_pairs(ob2[:10]))
+        elif any(group(q.get("objectives"), kind) for kind in (1, 2, 3, 5)):
+            warnings.append("objectives of quest %d %s have an unknown form" % (qid, q.get("name")))
         trig = q.get("triggerEnd")
         if isinstance(trig, list) and trig and isinstance(trig[0], str) and trig[0].strip():
             parts.append("tr=%s" % lua_str(trig[0].strip()))
@@ -787,6 +795,7 @@ with open(os.path.join(TARGET, "Data", "Entities.lua"), "w", encoding="utf-8") a
     handle.write("ns.Data.NPC = {\n" + "\n".join(npc_lines) + "\n}\n")
     handle.write("ns.Data.Obj = {\n" + "\n".join(obj_lines) + "\n}\n")
     handle.write("ns.Data.Item = {\n" + "\n".join(item_lines) + "\n}\n")
+    handle.write("ns.Data.Faction = {\n" + "\n".join("[%d]=%s," % (i, lua_str(G.FACTIONS[i])) for i in sorted(faction_used)) + "\n}\n")
 
 note_quests = {}
 note_dungeons = {}

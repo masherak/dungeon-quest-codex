@@ -89,6 +89,7 @@
 4322|Doprovod přes Detention Block: Windsor si jde pro výstroj a osvobodí přátele z cel. Nejdřív blok vyčisti a pak ho udrž naživu.
 4286|Dark Iron Fanny Packs padají z trpaslíků Anvilrage po celém dungeonu.
 4295|Private Rocknot sedí v hospodě Grim Guzzler. U barmana (Plugger Spazzring) kup Dark Iron Ale Mugs a dávej je Rocknotovi po jednom. Po pár korbelech vstane a prorazí zadní dveře hospody.
+82062|Skrytý quest, za který dostaneš hračku Traveler's Symbols. Běž rovnou k Ring of Law, vstup na most východně od něj a podívej se dolů vlevo: na patce pilíře stojí přátelský trpaslík Dark Iron. Seskoč k němu a promluv s ním. Pospěš si, zmizí asi pět minut poté, co do dungeonu vejde první hráč.
 4341|Kharan Mighthammer je zavřený v cele v Detention Block. Prison Cell Key padá z bossky High Interrogator Gerstahn.
 7201|Essence of the Elements padá z golemů a elementálů, třeba kolem bosse Golem Lord Argelmach a u Black Anvil.
 8961|Incendicite padá z bosse Lord Incendius u Black Anvil v Blackrock Depths a Ember z bosse Pyroguard Emberseer v Upper Blackrock Spire. Ve Foreveru je třetí částí Ash of Asharell: u Forgotten Brazier v Burning Steppes (72.6, 68.8) vyvolej nepřítele Executor Asharell a vezmi na něj celou skupinu. Hallowed Brazier prodávají quartermasteři Argent Dawn při reputaci Honored.
@@ -126,7 +127,7 @@
 7461|Zabij strážce u pěti pylonů po západním křídle a shoď tím silové pole, pak zabij bosse Immol'thar v jeho vězení. Potom vyjdi do Athenaeum a poraz bosse Prince Tortheldrin.
 7877|Po The Madness Within se ti otevře truhla s pokladem u paty schodů v Athenaeum.
 7631|Rituál se dělá ve vězení, kde byl Immol'thar, až bude mrtvý. Udržuj bell, wheel a candle v chodu, zatímco útočí démoni, pak poraz nepřítele Xorothian Dreadsteed a spoutej jeho ducha.
-7643|V západním křídle zabij bosse Tendris Warpwood. Vedle něj se objeví Ancient Equine Spirit; nakrm ho Manna-Enriched Horse Feed.
+7643|Manna-Enriched Horse Feed si obstarej předem: v Southshore ho vyrábí Merideth Carlson za 20 Enriched Manna Biscuits od quartermastera Argent Dawn a 50 zlatých. Pak v západním křídle zabij bosse Tendris Warpwood. Vedle něj se objeví Ancient Equine Spirit; promluv s ním, až budeš mít krmivo v batohu.
 7644|Nabídne ho Ancient Equine Spirit hned po nakrmení.
 1193|Rozbitá past leží na zemi v severním křídle. Oprav ji pomocí Thorium Widget a Frost Oil: zmrazí nepřítele Guard Slip'kik, což pomůže při tribute runu.
 5518|Knot Thimblejack je připoutaný v severním křídle. Ogre Tannin je v košíku v horním patře křídla; když ho vezmeš, přijde ogr. V hotovém obleku projdeš kolem bosse Captain Kromcrush.
@@ -182,7 +183,7 @@
 5125|Až bude mít Aurius medailon, přidá se k tobě v boji proti bossovi Baron Rivendare. Promluv s ním, až bude baron mrtvý.
 5212|Vzorky můžou padnout z kteréhokoli nemrtvého ve Stratholme.
 5213|Scourge Data je malá krabička, která se objeví v jednom ze tří zikkuratů na straně service gate. Zkontroluj všechny; vzít si ji může celá skupina.
-5214|Krám s tabákem, který měl Ezra Grimm, je na straně hlavní brány: od vchodu se drž vlevo až do slepé uličky. Když krabičku otevřeš, vyjde Fras Siabi a zaútočí.
+5214|Krám s tabákem, který měl Ezra Grimm, je na straně hlavní brány: od vchodu se drž vlevo až do slepé uličky. Když krabičku otevřeš, Ezra Grimm vyjde ven a zaútočí; tabák padá z něj.
 5243|Svěcená voda je v bednách se zásobami po celém městě. Z některých beden místo ní vyletí hmyz.
 5251|Archivist Galford stojí ve Scarlet Bastion na konci strany hlavní brány. Po jeho smrti spal Scarlet Archive za ním. Pokud máš i Of Love and Family, vezmi nejdřív obraz: shoří spolu s archivem.
 5262|Hlava padá z bosse Balnazzar, který se v poslední místnosti Scarlet Bastion skrývá jako Grand Crusader Dathrohan.

@@ -83,6 +83,8 @@ function ns:RowStatusText(id, status, info, extra)
         text = L.STATUS_LEVEL:format(info or q.r or 0)
     elseif status == STATUS.LOCKED and info == "item" then
         text = L.STATUS_NEEDS_ITEM:format(ns:Item(extra) or L.UNKNOWN)
+    elseif status == STATUS.LOCKED and info == "reputation" then
+        text = L.STATUS_NEEDS_REPUTATION:format(ns:Reputation(extra))
     elseif status == STATUS.LOCKED then
         text = L.STATUS_LOCKED:format(ns:QuestLabel(info))
     else

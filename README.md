@@ -8,11 +8,11 @@ Every dungeon and raid quest of **WoW Forever** in one window: what you have don
 
 ![The window with the quests of Blackrock Depths](docs/images/overview.jpg)
 
-- 484 quests for 35 dungeons and dungeon wings and 3 raids, each with your own progress
-- the state of every quest, and the reason when it is locked: level, an earlier quest, an item or a profession
+- 489 quests for 35 dungeons and dungeon wings and 3 raids, each with your own progress
+- the state of every quest, and the reason when it is locked: level, an earlier quest, reputation, an item or a profession
 - full quest chains with a check mark for every step, including the key and attunement chains
 - quest givers, turn-ins and entrances with map pins, TomTom is supported but not needed
-- 437 written tips: where the boss, chest or item is, what to bring and what people often miss
+- 444 written tips: where the boss, chest or item is, what to bring and what people often miss
 - English and Czech
 
 | Quest chains | What to do inside |
@@ -93,7 +93,7 @@ A tag publishes the version:
 2. Run `python3 scripts/release.py`, then commit and push.
 3. Put the tag `release/<version>` on that commit and push it.
 
-The workflow `ADDON_RELEASE` checks that the tag fits the version, builds the package with the [BigWigs packager](https://github.com/BigWigsMods/packager), compares it with the folder `DungeonQuestCodex` and uploads it to CurseForge and to the releases on GitHub. CurseForge needs the repository secret `CF_API_TOKEN` with a token from the [CurseForge settings](https://authors.curseforge.com/#/settings/api-tokens). Without it the version goes only to GitHub.
+The workflow `ADDON_RELEASE` checks that the tag fits the version, builds the package with the [BigWigs packager](https://github.com/BigWigsMods/packager), compares it with the folder `DungeonQuestCodex` and uploads it to CurseForge and to the releases on GitHub. CurseForge needs the repository secret `CF_API_TOKEN` with a token from the [CurseForge settings](https://authors.curseforge.com/#/settings/api-tokens). Without it the workflow stops before anything is published; add the secret and run the workflow again.
 
 `scripts/make_logo.py` and `scripts/make_gallery.py` draw the pictures and need Pillow.
 

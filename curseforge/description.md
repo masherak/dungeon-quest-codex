@@ -7,7 +7,7 @@ Type **/{SLASH}** or click the minimap button.
 ## What you get
 
 - **All dungeons on one list.** {QUESTS} quests for {DUNGEONS} dungeons and dungeon wings and {RAIDS} raids, each with your own progress. The new Forever dungeons, the Barrow Deeps and Hyjal Summit are in.
-- **The real state of every quest.** Done, ready to turn in, in your log with live counts, ready to pick up, or locked. If it is locked, you see why: your level, an earlier quest, an item or a profession.
+- **The real state of every quest.** Done, ready to turn in, in your log with live counts, ready to pick up, or locked. If it is locked, you see why: your level, an earlier quest, reputation, an item or a profession.
 - **Whole quest chains, step by step.** Every step has its own check mark, so you know which one comes next. That includes the long key and attunement chains for Onyxia's Lair, Upper Blackrock Spire and Scholomance.
 - **Where to go.** Quest givers and turn-ins with coordinates. Click a pin for a waypoint, right-click it to open the map.
 - **What to do inside.** {NOTES} quests have a tip written for this addon: where the boss, chest or item is, what to bring and what people often miss.

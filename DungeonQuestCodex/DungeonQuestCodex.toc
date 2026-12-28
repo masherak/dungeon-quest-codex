@@ -1,7 +1,7 @@
 ## Interface: 16001, 16002
 ## Title: Dungeon Quest Codex
 ## Notes: Every dungeon and raid quest in WoW Forever: what you have done, what is left, where to pick it up and what to do inside. /dqc
-## Version: 1.0.0
+## Version: 1.1.0
 ## SavedVariables: DungeonQuestCodexDB
 ## IconTexture: Interface\AddOns\DungeonQuestCodex\Media\Logo64.tga
 ## Category: Quests

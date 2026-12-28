@@ -62,8 +62,10 @@ DM_AREA_WING = {10022: "N", 10023: "W", 10024: "W", 10025: "W", 10026: "E", 1002
 EXTRA = {
     "HOT": [98423],
     "VC": [373, 1654, 95036],
-    "SFK": [1654, 95036, 1740, 78261],
+    "SFK": [1654, 95036, 1740, 78261, 78270],
     "BFD": [1740, 1442, 95042],
+    "ROL": [97290],
+    "AP": [95264],
     "RFK": [1701, 1838, 79360, 96264],
     "ULD": [1956],
     "ZF": [80411, 82084],
@@ -84,6 +86,8 @@ GROUP_EXTRA = {
     "BRS": [5103, 8961, 8994, 8996, 96075, 5306, 84377, 97883, 98969, 98970, 98974],
     "STRAT": [5464, 8946, 7642, 97179, 84330, 96087, 5305, 5307, 98979, 98981, 99004],
 }
+
+FACTIONS = {72: "Stormwind", 576: "Timbermaw Hold", 2819: "The Watchers"}
 
 CHAIN_EXTRA = [*range(84195, 84211), 97414, 97450, 5164, 5166, 5167, 100282]
 
@@ -153,7 +157,7 @@ BOSS_WINGS = {
         "U": ["Pyroguard Emberseer", "Solakar Flamewreath", "Goraluk Anvilcrack", "Warchief Rend Blackhand", "The Beast", "Lord Valthalak", "General Drakkisath"],
     },
     "STRAT": {
-        "M": ["Skul", "Hearthsinger Forresten", "The Unforgiven", "Postmaster Malown", "Timmy the Cruel", "Malor the Zealous", "Cannon Master Willey", "Crimson Hammersmith", "Archivist Galford", "Balnazzar", "Jarien and Sothos"],
+        "M": ["Skul", "Ezra Grimm", "Hearthsinger Forresten", "The Unforgiven", "Postmaster Malown", "Timmy the Cruel", "Malor the Zealous", "Cannon Master Willey", "Crimson Hammersmith", "Archivist Galford", "Balnazzar", "Jarien and Sothos"],
         "S": ["Stonespine", "Baroness Anastari", "Black Guard Swordsmith", "Nerub'enkan", "Maleki the Pallid", "Magistrate Barthilas", "Ramstein the Gorger", "Baron Rivendare"],
     },
 }
@@ -168,13 +172,13 @@ BOSS_ORDER_OVERRIDE = {
     109: ["Atal'alarion", "Dreamscythe", "Weaver", "Jammal'an the Prophet", "Morphaz", "Hazzas", "Avatar of Hakkar", "Shade of Eranikus"],
     189: None,
     3065: ["Faldrim Anvilmar", "Magmatus", "Plunder", "Durgen Dirgehammer"],
-    2999: ["Witherfang", "The Baron", "Viktor the Vile", "The Abandoned", "Bjork", "Rath'mael"],
+    2999: ["Witherfang", "The Baron", "Viktor the Vile", "The Abandoned", "Bjork", "Rath'mael", "Lordaeron Captain"],
     2970: ["Zul'Alai", "Primeval Elemental", "Var'Taka", "Captain Dreadrise", "Deathless Marrow", "Min'loth the Serpent"],
     3039: ["Slavecrusher Grox", "Twilight Commander Zarmok", "War Handler Ashka", "Nar'gurk", "Bossman Toof", "Overlord Mugg"],
     2959: ["Atrexis the Grave Knight", "Lyn the Ignored", "Mana Devourer", "Arcane Anomaly", "Fel Ancient", "Arcanic Enigma", "Unstable Sentinel", "Shade of the Archmage"],
     2994: ["Tidemistress Ca'zass", "Overseer Wrex", "Katerina the Cleaner", "Blazeroar", "The Questioner"],
     2974: ["Impaan the Imprisoner", "Withermaw", "Bonesnout the Unbroken", "Unbound Spirit", "Elder Shaman Bloodmane", "Blackmaw Behemoth", "Varrox Bleakhoof"],
-    3001: ["Cinder", "Titanosaur", "Snowtalon", "Tor'Rel and Izha'Rel", "Vitrix", "Direhorn Matriarch", "Thunderhoof", "Venomridge", "Bolt", "Nanaya"],
+    3001: ["Cinder", "Titanosaur", "Snowtalon", "Tor'Rel and Izha'Rel", "Vitrix", "Direhorn Matriarch", "Thunderhoof", "Venomridge", "Bolt", "King Op", "Nanaya"],
     289: ["Kirtonos the Herald", "Jandice Barov", "Rattlegore", "Marduk Blackpool", "Vectus", "Ras Frostwhisper", "Kormok", "Instructor Malicia", "Doctor Theolen Krastinov", "Lorekeeper Polkelt", "The Ravenian", "Lord Alexei Barov", "Lady Illucia Barov", "Darkmaster Gandling"],
 }
 
@@ -190,12 +194,13 @@ MANUAL_QUESTS.update({
 
 PATCH_QUESTS = {
     96265: {"startedBy": {"3": [277154]}, "requiredClasses": 0, "nextQuestInChain": 96266},
-    96266: {"requiredClasses": 0, "preQuestSingle": [96265]},
+    96266: {"requiredClasses": 0, "preQuestSingle": [96265], "requiredMinRep": [2819, 9000]},
     97252: {"startedBy": [[268606]], "finishedBy": [[268606]], "requiredClasses": 0, "requiredRaces": 0, "preQuestSingle": [96266], "zoneOrSort": 16871, "objectivesText": ["Take the finished Brooch of the Wardens from Thera Duskwhisper."]},
     97182: {"finishedBy": [[14566]]},
     97183: {"startedBy": [[14566]], "preQuestSingle": [97182]},
     97185: {"finishedBy": [[14568]]},
     100282: {"questLevel": 60, "preQuestSingle": [97185]},
+    98325: {"nextQuestInChain": 4903},
     95250: {"startedBy": [[265701]], "finishedBy": [[265701]]},
     95790: {"startedBy": {"2": [900002]}},
     96379: {"objectives": {"3": [[274041]]}},

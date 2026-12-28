@@ -554,6 +554,9 @@ local function statusDetail(id, q, status, info, extra)
     elseif status == STATUS.LOCKED and info == "item" then
         title = L.BOX_ITEM_TITLE
         sub = L.BOX_ITEM:format(ns:Item(extra) or L.UNKNOWN)
+    elseif status == STATUS.LOCKED and info == "reputation" then
+        title = L.BOX_REPUTATION_TITLE
+        sub = L.BOX_REPUTATION:format(ns:Reputation(extra))
     elseif status == STATUS.LOCKED then
         title = L.BOX_LOCKED_TITLE
         sub = L.BOX_LOCKED:format(ns:QuestLabel(info))
@@ -814,6 +817,7 @@ local OVERVIEW_NOW = {
 local OVERVIEW_LATER = {
     { "locked", "SEC_OV_LOCKED" },
     { "item", "SEC_OV_ITEM" },
+    { "reputation", "SEC_OV_REPUTATION" },
     { "level", "SEC_OV_LEVEL" },
     { "repeatable", "SEC_OV_REPEAT" },
 }
@@ -834,8 +838,8 @@ local function overviewGroup(id, d)
         return ns:IsPickedUpInside(q, d) and "inside" or "pickup"
     elseif status == STATUS.LEVEL then
         return "level"
-    elseif why == "item" then
-        return "item"
+    elseif why == "item" or why == "reputation" then
+        return why
     end
     return "locked"
 end
