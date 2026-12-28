@@ -63,7 +63,7 @@
 96332|Nagy Strashaz jsou první nepřátelé dungeonu. Tidemistress Ca'zass je první boss, na konci chodby rovně od vchodu, po boku má dvě Enchantresses.
 96381=96332
 96334|Šátky padají z lidských stráží Defias, většina jich je v levé chodbě cestou k bossovi Overseer Wrex. Každý šátek dostane jen jeden hráč, takže plná skupina může potřebovat víc průchodů. Quest končí v Orgrimmaru, čeká tam Eitrigg.
-96335|Mason Connery sedí v cele v komnatě, kde je poslední boss Zarla Ober. Vezmi si jeho quest dřív, než někdo zabije bosse The Questioner, jinak se nenabídne. The Questioner je za zamčenými dveřmi poblíž vchodu, které otevře svazek klíčů z bosse Overseer Wrex. Klíč odevzdej rychle: jakmile to udělá první hráč, Mason brzy odejde.
+96335|Mason Connery sedí v cele v komnatě, kde je poslední boss Zarla Ober. Vezmi si jeho quest dřív, než někdo zabije bosse The Questioner, jinak se nenabídne. The Questioner je za zamčenými dveřmi poblíž vchodu, které otevře svazek klíčů z bosse Overseer Wrex. Klíč mu přines; až bude volný, přesune se ke vchodu do dungeonu, takže kdo ho nestihl, odevzdá quest tam.
 96337|Jdi do hostince v Moonbrook ve Westfallu (43.4, 67.9), nahoru do prostřední místnosti. Nejdřív klikni na uvolněné prkno v rohu, potom na truhlu.
 96376|Odevzdej Document Box z truhly v Moonbrook, kterou tam má Mason Connery. Místo toho ji můžeš taky prodat obchodníkovi za 25 zlatých.
 96377=96376
@@ -88,6 +88,7 @@
 95928|U každého ze čtyř Archival Panels leží jeden úlomek krystalu: nahoře na západní horské cestě, v jeskyni za levým vodopádem na severu, v jeskyni za horskou branou a za bossem Venomridge kousek jižně od Achromatic Crystal.
 97049|Seeping Slimes jsou malé slizy kolem dehtových jam na jihu kráteru, poblíž Achromatic Crystal.
 1442|Jen pro paladiny. Vezmi si ho, než odejdeš z Auberdine, zpátky je to daleko. Corrupted Kor Gem padá z nag v Blackfathom Deeps a těsně před nimi, ne ze satyrů. Vyčištěný drahokam potřebuješ pro The Test of Righteousness.
+95042|Jen pro hordské paladiny. Zadává ho Ulric Frostveil na Zoram Strand (11.8, 34.5), tak se tam zastav, než půjdeš dovnitř. Corrupted Kor Gem padá z nag v Blackfathom Deeps a těsně před nimi. Ulric ti ho vymění za vyčištěný drahokam, který chce A Moon-Kissed Blade.
 5305|Jen pro blacksmithy. Dokončením se staneš Master Hammersmith a cesty sekery a meče se ti navždy zavřou. Na straně hlavní brány Stratholme hledej ve Scarlet Bastion pergamen Blacksmithing Plans, ještě před bossem Cannon Master Willey. Kliknutí vyvolá hned vedle tebe nepřítele Crimson Hammersmith, takže nejdřív vyčisti místnost a svolej skupinu.
 5306|Jen pro blacksmithy. Dokončením se staneš Master Axesmith a cesty kladiva a meče se ti navždy zavřou. Shadow Hunter Vosh'gajin je trollí bosska v Lower Blackrock Spire. Zaklíná hráče kouzlem hex, tak měj připravený dispel. Vezmi její snakestone a odnes ho do Everlooku, čeká tam Kilram.
 5307|Jen pro blacksmithy. Dokončením se staneš Master Swordsmith a cesty kladiva a sekery se ti navždy zavřou. Do Stratholme vejdi přes service gate a jdi k prvnímu zikkuratu, kde čeká Baroness Anastari. Blacksmithing Plans leží na zemi vpravo od jeho schodů. Kliknutí vyvolá nepřítele Black Guard Swordsmith; zabij ho kvůli insignii.

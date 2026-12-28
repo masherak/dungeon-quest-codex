@@ -63,7 +63,7 @@ EXTRA = {
     "HOT": [98423],
     "VC": [373, 1654, 95036],
     "SFK": [1654, 95036, 1740, 78261],
-    "BFD": [1740, 1442],
+    "BFD": [1740, 1442, 95042],
     "RFK": [1701, 1838, 79360, 96264],
     "ULD": [1956],
     "ZF": [80411, 82084],
@@ -81,9 +81,11 @@ EXTRA = {
 GROUP_EXTRA = {
     "SM": [1951, 78676, 79946, 79963, 79970],
     "DM": [5526, 7581, 7631, 7643, 7644, 96076, 97182, 97183, 7649, 7650, 7651, 99008, 99010, 99015, 99027, 99030, 99033],
-    "BRS": [5103, 8961, 8996, 96075, 5306, 84377, 97883, 98969, 98970, 98974],
+    "BRS": [5103, 8961, 8994, 8996, 96075, 5306, 84377, 97883, 98969, 98970, 98974],
     "STRAT": [5464, 8946, 7642, 97179, 84330, 96087, 5305, 5307, 98979, 98981, 99004],
 }
+
+CHAIN_EXTRA = [*range(84195, 84211), 97414, 97450, 5164, 5166, 5167, 100282]
 
 MANUAL_QUESTS = {
     96087: {
@@ -109,7 +111,7 @@ WINGS = {
     5001: ["L"], 5002: ["L"], 5081: ["L"], 4903: ["L"], 4742: ["L"], 4743: ["L", "U"], 4788: ["L"], 5089: ["L"],
     5102: ["U"], 4764: ["U"], 4765: ["U"], 4766: ["U"], 4768: ["U"], 4769: ["U"], 4734: ["U"], 4735: ["U"], 4907: ["U"],
     5047: ["U"], 4974: ["U"], 6569: ["U"], 6602: ["U"], 6502: ["U"], 5160: ["U"], 5127: ["U"], 8966: ["L"], 8989: ["L"],
-    8995: ["U"], 98325: ["L", "U"], 5103: ["L"], 8961: ["U"], 8996: ["U"], 96075: ["L", "U"],
+    8995: ["U"], 98325: ["L", "U"], 5103: ["L"], 8961: ["U"], 8994: ["L", "U"], 8996: ["U"], 96075: ["L", "U"],
     5306: ["L"], 84377: ["U"], 97883: ["U"], 98969: ["U"], 98970: ["U"], 98974: ["U"],
 
     5122: ["M"], 5125: ["M", "S"], 5212: ["M", "S"], 5213: ["S"], 5214: ["M"], 5243: ["M", "S"], 5251: ["M"], 5262: ["M"],
@@ -148,7 +150,7 @@ BOSS_WINGS = {
     },
     "BRS": {
         "L": ["Highlord Omokk", "Shadow Hunter Vosh'gajin", "War Master Voone", "Mor Grayhoof", "Mother Smolderweb", "Urok Doomhowl", "Quartermaster Zigris", "Halycon", "Gizrul the Slavener", "Overlord Wyrmthalak"],
-        "U": ["Pyroguard Emberseer", "Warchief Rend Blackhand", "The Beast", "Lord Valthalak", "General Drakkisath"],
+        "U": ["Pyroguard Emberseer", "Solakar Flamewreath", "Goraluk Anvilcrack", "Warchief Rend Blackhand", "The Beast", "Lord Valthalak", "General Drakkisath"],
     },
     "STRAT": {
         "M": ["Skul", "Hearthsinger Forresten", "The Unforgiven", "Postmaster Malown", "Timmy the Cruel", "Malor the Zealous", "Cannon Master Willey", "Crimson Hammersmith", "Archivist Galford", "Balnazzar", "Jarien and Sothos"],
@@ -159,6 +161,8 @@ BOSS_WINGS = {
 BOSS_ORDER_OVERRIDE = {
     3052: ["Chillhowl", "Elder Tangleclaw", "Khalith the Dreadspinner", "Well of Sorrow", "Amethrax", "Del'lynar Songwood", "Ravus and Darlissa", "Sonya Darkhallow", "Umbrinoth"],
     2981: ["Bandalar, Summit Guardian", "Ancient of Decay", "Time-Lost Battalion", "Sylvestris Dusksong", "Old Gloomlurker", "Gharalis the Abyssal", "Kathris the Haunted", "Anara Chillwind", "Elder Minderel", "Tracker Stillwind", "Council of Thorns", "Nythus the Dreambound", "Valdrus Blackthorne, the Wild King"],
+    36: ["Rhahk'Zor", "Miner Johnson", "Sneed", "Gilnid", "Mr. Smite", "Cookie", "Captain Greenskin", "Edwin VanCleef"],
+    349: ["Noxxion", "Razorlash", "Lord Vyletongue", "Celebras the Cursed", "Landslide", "Tinkerer Gizlock", "Rotgrip", "Princess Theradras"],
     48: ["Ghamoo-ra", "Lady Sarevess", "Gelihast", "Lorgus Jett", "Baron Aquanis", "Twilight Lord Kelris", "Old Serra'kis", "Aku'mai"],
     90: ["Grubbis", "Viscous Fallout", "Electrocutioner 6000", "Crowd Pummeler 9-60", "Mekgineer Thermaplugg"],
     109: ["Atal'alarion", "Dreamscythe", "Weaver", "Jammal'an the Prophet", "Morphaz", "Hazzas", "Avatar of Hakkar", "Shade of Eranikus"],
@@ -190,6 +194,11 @@ PATCH_QUESTS = {
     97252: {"startedBy": [[268606]], "finishedBy": [[268606]], "requiredClasses": 0, "requiredRaces": 0, "preQuestSingle": [96266], "zoneOrSort": 16871, "objectivesText": ["Take the finished Brooch of the Wardens from Thera Duskwhisper."]},
     97182: {"finishedBy": [[14566]]},
     97183: {"startedBy": [[14566]], "preQuestSingle": [97182]},
+    97185: {"finishedBy": [[14568]]},
+    100282: {"questLevel": 60, "preQuestSingle": [97185]},
+    95250: {"startedBy": [[265701]], "finishedBy": [[265701]]},
+    95790: {"startedBy": {"2": [900002]}},
+    96379: {"objectives": {"3": [[274041]]}},
 }
 
 PATCH_NPCS = {
@@ -198,6 +207,9 @@ PATCH_NPCS = {
     6181: {"spawns": {1: [[52.6, 36.8]]}, "zoneID": 1},
     16033: {"spawns": {46: [[32.2, 25.4]]}, "zoneID": 46},
     264936: {"spawns": {1: [[64.8, 58.4]]}, "zoneID": 1},
+    250077: {"name": "Kathris the Haunted"},
+    250079: {"name": "Valdrus Blackthorne, the Wild King"},
+    265701: {"zoneID": 16611},
     268044: {"friendlyToFaction": "AH"},
     259912: {"name": "Sonya Darkhallow", "zoneID": 16871, "rank": 3},
     259913: {"name": "Umbrinoth", "zoneID": 16871, "rank": 3},
@@ -212,6 +224,7 @@ PATCH_NPCS.update({
 
 PATCH_OBJECTS = {
     900001: {"name": "Cache of the Wardens", "zoneID": 16871},
+    900002: {"name": "Torn Field Journal", "zoneID": 16667},
 }
 
 PATCH_ITEMS = {

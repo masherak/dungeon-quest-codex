@@ -60,7 +60,7 @@
 8422=8413
 8425=8413
 9053|Atal'alarion je strážce, kterého vyvolá hádanka se sochami v nejnižší místnosti. Sochy aktivuj v tomhle pořadí: jih, sever, jihozápad, jihovýchod, severozápad, severovýchod.
-96088|Tři bossové ve třech dungeonech: Shade of Eranikus v Sunken Temple, Varrox Bleakhoof v Blackmaw Hold a Nanaya v The Shaper's Terrace. Quest se vrací každý týden.
+96088|Tři bossové ve třech dungeonech: Shade of Eranikus v Sunken Temple, Varrox Bleakhoof v Blackmaw Hold a Nanaya v The Shaper's Terrace. Pix nabízí každý týden jen jeden ze svých čtyř questů In Demand a při týdenním resetu ti zmizí z deníku, takže ho odevzdej dřív.
 3801|Franclorn Forgewright mluví jen s mrtvými. Zemři uvnitř Blackrock Mountain a promluv s jeho duchem u hrobky na plošině nad lávou, poblíž vchodu do dungeonu.
 3802|Fineous Darkvire obchází Hall of Crafting, kousek od místa, kde je Lord Incendius. Ironfel odnes do Shrine of Thaurissan a vlož ho na sochu (Franclorn Forgewright); dostaneš Shadowforge Key.
 3907|Lord Incendius stojí u Black Anvil.
@@ -94,7 +94,7 @@
 8961|Incendicite padá z bosse Lord Incendius u Black Anvil v Blackrock Depths a Ember z bosse Pyroguard Emberseer v Upper Blackrock Spire. Ve Foreveru je třetí částí Ash of Asharell: u Forgotten Brazier v Burning Steppes (72.6, 68.8) vyvolej nepřítele Executor Asharell a vezmi na něj celou skupinu. Hallowed Brazier prodávají quartermasteři Argent Dawn při reputaci Honored.
 9015|Spusť event v Ring of Law, a zatímco High Justice Grimstone čte rozsudek, zapíchni Banner of Provocation doprostřed arény. Místo obvyklých bestií vyjde Theldren se svými gladiátory.
 97197|Úlomek padá z bosse Magmus. Hlídá Iron Hall před trůnním sálem císaře.
-96075|Tři bossové: General Drakkisath v Upper Blackrock Spire, Overlord Wyrmthalak v Lower Blackrock Spire a Emperor Thaurissan v Blackrock Depths. Quest se vrací každý týden.
+96075|Tři bossové: General Drakkisath v Upper Blackrock Spire, Overlord Wyrmthalak v Lower Blackrock Spire a Emperor Thaurissan v Blackrock Depths. Pix nabízí každý týden jen jeden ze svých čtyř questů In Demand a při týdenním resetu ti zmizí z deníku, takže ho odevzdej dřív.
 4771|Dawn's Gambit polož do Viewing Room, učebny, kde učí Vectus a Marduk Blackpool. Studenti se změní v kostlivce a Vectus začne útočit.
 5341|Čtyři listiny leží na stolech. Southshore: v levém rohu prvního velkého sálu. Tarren Mill: vedle schodů, které vedou dolů k bossce Jandice Barov. Brill: na pravé straně laboratoře, kde je Ras Frostwhisper. Caer Darrow: v místnosti, kde je Lord Alexei Barov, jedné ze šesti kolem Headmaster's Study.
 5343=5341
@@ -111,7 +111,7 @@
 8969|V laboratoři, kde je Ras Frostwhisper, použij Brazier of Beckoning a vyvoláš bosse Kormok. Místnost nejdřív vyčisti.
 8992=8969
 6502|General Drakkisath je poslední boss Upper Blackrock Spire. Je to poslední krok dlouhé série Aliance, která začíná u Marshala Windsora v Blackrock Depths.
-6602|General Drakkisath je poslední boss Upper Blackrock Spire. Je to poslední krok dlouhé série Hordy, která začíná questem Warlord's Command.
+6602|General Drakkisath je poslední boss Upper Blackrock Spire. Je to poslední krok dlouhé série Hordy, která začíná v Kargathu questy Blood and Thunder a Warlord's Command.
 7490|Hlava Onyxie padá při každém zabití jen pro jednoho hráče. Použitím začni quest.
 7495=7490
 7509|Během boje polož Unfired Ancient Blade na zem před Onyxii, aby na čepel dýchla oheň. Seber Heated Ancient Blade a použij ji na její tělo, než vychladne.
@@ -145,7 +145,7 @@
 8948|Falrin Treeshaper stojí v Athenaeum, knihovně Dire Maul.
 8949|Ogre Warbeads padají z ogrů v severním křídle Dire Maul a z ogrů v Lower Blackrock Spire.
 8950|Jeering Spectre's Essence padá z duchů v západním křídle. Dark Runes jsou ze Scholomance.
-96076|Tři bossové ve třech křídlech: Alzzin the Wildshaper na východě, Prince Tortheldrin na západě a King Gordok na severu. Quest se vrací každý týden.
+96076|Tři bossové ve třech křídlech: Alzzin the Wildshaper na východě, Prince Tortheldrin na západě a King Gordok na severu. Pix nabízí každý týden jen jeden ze svých čtyř questů In Demand a při týdenním resetu ti zmizí z deníku, takže ho odevzdej dřív.
 4701|Halycon je worgí matka v doupěti ve spodní části Spire. Po její smrti přiběhne její druh Gizrul the Slavener.
 4724=4701
 4729|Klec použij na Bloodaxe Worg Pup v doupěti worgů, kde je Halycon.
@@ -156,6 +156,7 @@
 4982|Bijou's Belongings je malá krabička, která může stát na několika místech hlouběji ve Spire, třeba v místnosti bosse War Master Voone nebo u rampy dolů k pavoukům. Cestou se rozhlížej a přines ji zpátky.
 5001=4982
 5081|Tři bossové spodní části Spire: Highlord Omokk nahoře v ogří části, War Master Voone v trollí části a Overlord Wyrmthalak úplně na konci.
+98325|Novinka ve Foreveru, první krok série Hordy, na jejímž konci je Drakefire Amulet do Onyxia's Lair. Hned ho odevzdej v Kargathu, bere si ho Warlord Goretooth, pak s ním promluv znovu a odpovídej na jeho otázky. Dostaneš dopis, kterým začíná Warlord's Command.
 4903|Tři bossové spodní části Spire: Highlord Omokk nahoře v ogří části, War Master Voone v trollí části a Overlord Wyrmthalak úplně na konci. Important Blackrock Documents leží na zemi vedle jednoho z nich.
 4742|Zadavatel questu vypadá jako Scarshield Infiltrator, který stojí sám v malé místnosti ve spodní části Spire; že je to Vaelan, prozradí, až za ním přijdeš s Unadorned Seal of Ascension, která vzácně padá z orků. Drahokamy padají z bossů Highlord Omokk (Spirestone), War Master Voone (Smolderthorn) a Overlord Wyrmthalak (Bloodaxe).
 4743|Tenhle krok je mimo dungeon: ve Wyrmbog v Dustwallow Marsh oslab draka jménem Emberstrife, polož před něj pečeť a nech ji vykovat v jeho plamenech. Hotová pečeť otevírá Upper Blackrock Spire.
@@ -174,6 +175,7 @@
 5160|Awbee je modré dráče přikované v horní části Spire. Promluv s ním a šupinu odnes do Winterspringu, čeká tam Haleh: dostaneš se k ní jeskyní Mazthoril, když stoupneš na runu v zadní místnosti.
 5127|Goraluk Anvilcrack pracuje u výhně v horní části Spire. Zabij ho a na jeho tělo použij Blood Stained Pike. Nedokovaný breastplate leží vedle jeho výhně.
 5047|Zadavatel questu je schovaný uvnitř bosse The Beast v horní části Spire. Objeví se, až bude boss mrtvý a jeho tělo stažené z kůže, na což je potřeba velmi vysoký Skinning.
+8994|Bracers padají z orků v obou částech Blackrock Spire, v horní častěji, a čtyřicet kusů může zabrat víc průchodů. Flask of Supreme Power vyrábějí alchymisté, tak ho hledej v aukci nebo se zeptej v guildě.
 8995|V místnosti bosse The Beast použij Brazier of Beckoning a vyvoláš bosse Lord Valthalak. Po jeho smrti použij na tělo amulet a promluv s jeho duchem.
 8996|Nabídne ho Spirit of Lord Valthalak hned po boji.
 5122|Malor's Strongbox stojí ve Scarlet Bastion, vedle bosse Malor the Zealous. Medailon přines zpátky do kaple na straně hlavní brány, čeká tam Aurius.
@@ -211,4 +213,4 @@
 96773|Oko je modrá koule hned vedle posledního bosse, kterým je Amnennar the Coldbringer. Nejdřív ho zabij a pak ať na ni všichni hned po sobě kliknou: chvilku po prvním hráči už nemusí jít vzít.
 97196=96773
 96776|Za Earth Song Falls je komnata plná bílých krystalů, kterou hlídají obři a kde stojí boss Landslide. Shard of Pure Light je na nejvyšším místě té komnaty, kousek od něj.
-96087|Tři poslední bossové: Darkmaster Gandling ve Scholomance, Baron Rivendare na konci strany service gate ve Stratholme a Grand Crusader Dathrohan, který se mění v Balnazzara, ve Scarlet Bastion na straně hlavní brány. Quest se vrací každý týden.
+96087|Tři poslední bossové: Darkmaster Gandling ve Scholomance, Baron Rivendare na konci strany service gate ve Stratholme a Grand Crusader Dathrohan, který se mění v Balnazzara, ve Scarlet Bastion na straně hlavní brány. Pix nabízí každý týden jen jeden ze svých čtyř questů In Demand a při týdenním resetu ti zmizí z deníku, takže ho odevzdej dřív.

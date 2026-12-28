@@ -18,7 +18,7 @@ DUNGEONS = {
     "ST": "The Temple of Atal'Hakkar sits in the lake in the middle of the Swamp of Sorrows. Swim down and walk through the outer halls to the portal. Inside there is a lower ring with the statues, an upper ring with six troll mini-bosses, then Jammal'an and the dragons.",
     "BRD": "Reached through Blackrock Mountain: take the chain down into the Molten Span. The dungeon is huge, so decide first which part you need: the Detention Block, the Ring of Law, Shadowforge City with the Grim Guzzler, or the Emperor at the far end.",
     "SCHOLO": "On the island of Caer Darrow in the Western Plaguelands. The door needs the Skeleton Key, or a rogue or blacksmith who can open it.",
-    "ONY": "Onyxia's Lair is in the Wyrmbog in Dustwallow Marsh. Every raid member needs the Drakefire Amulet. Alliance earns it through the Marshal Windsor chain, Horde through Warlord's Command and Rexxar; both end with General Drakkisath in Upper Blackrock Spire.",
+    "ONY": "Onyxia's Lair is in the Wyrmbog in Dustwallow Marsh. Every raid member needs the Drakefire Amulet. Alliance earns it through the Marshal Windsor chain, Horde through the chain of Warlord Goretooth in Kargath, which starts with Blood and Thunder and leads to Rexxar; both end with General Drakkisath in Upper Blackrock Spire.",
 }
 
 QUESTS = {

@@ -266,24 +266,26 @@ def givers(value):
     return out
 
 
+def first_value(entry):
+    if isinstance(entry, list):
+        return entry[0] if entry else None
+    if isinstance(entry, dict):
+        return entry.get("1")
+    return entry
+
+
 def objectives(q):
     out = []
     ob = q.get("objectives")
-    for entry in group(ob, 1):
-        npc_id = entry[0] if isinstance(entry, list) else entry
-        if isinstance(npc_id, int):
-            out.append((1, npc_id))
-    for entry in group(ob, 2):
-        object_id = entry[0] if isinstance(entry, list) else entry
-        if isinstance(object_id, int):
-            out.append((2, object_id))
-    for entry in group(ob, 3):
-        item_id = entry[0] if isinstance(entry, list) else entry
-        if isinstance(item_id, int):
-            out.append((3, item_id))
+    for kind in (1, 2, 3):
+        for entry in group(ob, kind):
+            entity_id = first_value(entry)
+            if isinstance(entity_id, int):
+                out.append((kind, entity_id))
     for entry in group(ob, 5):
-        if isinstance(entry, list) and entry and isinstance(entry[0], list):
-            for npc_id in entry[0][:4]:
+        credited = first_value(entry)
+        if isinstance(credited, list):
+            for npc_id in credited[:4]:
                 if isinstance(npc_id, int):
                     out.append((1, npc_id))
     return out
@@ -418,6 +420,7 @@ for p, kids in children.items():
     if len(kids) <= 3:
         follow |= kids
 closure |= follow
+closure |= {qid for qid in G.CHAIN_EXTRA if usable(qid)}
 
 print("selected quests:", len(selected), "closure:", len(closure))
 
@@ -618,8 +621,11 @@ for item_id in pending_items:
     item_lines.append("[%d]={%s%s}," % (item_id, lua_str(name), extra))
 
 
+CREDIT_RX = re.compile(r"^\[DNT\] Kill Credit: ")
+
+
 def entity_line(eid, e):
-    name = e.get("name") or "?"
+    name = CREDIT_RX.sub("", e.get("name") or "?")
     loc = location(e)
     if not loc:
         return "[%d]={%s}," % (eid, lua_str(name))
